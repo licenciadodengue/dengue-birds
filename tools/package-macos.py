@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import sys
 import tempfile
+
+from package_update import stage_macos_helper
 import zipfile
 from pathlib import Path
 
@@ -28,7 +30,7 @@ def inspect_bundle(bundle, version, arch):
         raise ValueError(f"Unexpected release version in {bundle.name}")
     executable = contents / "MacOS" / metadata["CFBundleExecutable"]
     subprocess.run(["codesign", "--verify", "--deep", "--strict", bundle], check=True)
-    subprocess.run(["lipo", "-verify_arch", arch, executable], check=True)
+    subprocess.run(["lipo", executable, "-verify_arch", arch], check=True)
     commands = subprocess.check_output(["otool", "-l", executable], text=True)
     if not re.search(r"^\s*minos 15\.0(?:\.0)?\s*$", commands, re.MULTILINE):
         raise ValueError(f"Unexpected deployment target in {bundle.name}")
@@ -90,9 +92,13 @@ def main():
         work = Path(tmp)
         stage = work / label
         stage.mkdir()
+        bundles = []
         for fmt, suffix in (("VST3", ".vst3"), ("Standalone", ".app")):
             bundle = stage / (NAME + suffix)
             shutil.copytree(product / fmt / bundle.name, bundle, symlinks=True)
+            bundles.append(bundle)
+        stage_macos_helper(bundles)
+        for bundle in bundles:
             subprocess.run(["codesign", "--force", "--timestamp=none", "--sign", "-", bundle], check=True)
         source_bank = build / "bank" / (NAME + ".bank")
         count = add_credits(stage, source_bank)
