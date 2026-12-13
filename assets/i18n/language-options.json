@@ -1,0 +1,1058 @@
+[
+  {
+    "route": "es",
+    "tag": "es-AR",
+    "native": "Español (Argentina)",
+    "dir": "ltr"
+  },
+  {
+    "route": "es-ES",
+    "tag": "es-ES",
+    "native": "Español (España)",
+    "dir": "ltr"
+  },
+  {
+    "route": "en",
+    "tag": "en",
+    "native": "English",
+    "dir": "ltr"
+  },
+  {
+    "route": "ru",
+    "tag": "ru",
+    "native": "Русский",
+    "dir": "ltr"
+  },
+  {
+    "route": "la",
+    "tag": "la",
+    "native": "Latine",
+    "dir": "ltr"
+  },
+  {
+    "route": "ja",
+    "tag": "ja",
+    "native": "日本語",
+    "dir": "ltr"
+  },
+  {
+    "route": "it",
+    "tag": "it",
+    "native": "Italiano",
+    "dir": "ltr"
+  },
+  {
+    "route": "fr",
+    "tag": "fr",
+    "native": "Français",
+    "dir": "ltr"
+  },
+  {
+    "route": "de",
+    "tag": "de",
+    "native": "Deutsch",
+    "dir": "ltr"
+  },
+  {
+    "route": "nl",
+    "tag": "nl",
+    "native": "Nederlands",
+    "dir": "ltr"
+  },
+  {
+    "route": "zh",
+    "tag": "zh-Hans",
+    "native": "中文（简体）",
+    "dir": "ltr"
+  },
+  {
+    "route": "zh-Hant",
+    "tag": "zh-Hant",
+    "native": "中文（繁體）",
+    "dir": "ltr"
+  },
+  {
+    "route": "pt",
+    "tag": "pt-BR",
+    "native": "Português (Brasil)",
+    "dir": "ltr"
+  },
+  {
+    "route": "pt-PT",
+    "tag": "pt-PT",
+    "native": "Português (Portugal)",
+    "dir": "ltr"
+  },
+  {
+    "route": "ca",
+    "tag": "ca",
+    "native": "Català",
+    "dir": "ltr"
+  },
+  {
+    "route": "eu",
+    "tag": "eu",
+    "native": "Euskara",
+    "dir": "ltr"
+  },
+  {
+    "route": "gn",
+    "tag": "gn",
+    "native": "Avañe'ẽ",
+    "dir": "ltr"
+  },
+  {
+    "route": "quz",
+    "tag": "quz",
+    "native": "Runa Simi",
+    "dir": "ltr"
+  },
+  {
+    "route": "cmn-Hans",
+    "tag": "cmn-Hans",
+    "native": "普通话",
+    "dir": "ltr"
+  },
+  {
+    "route": "yue-Hant",
+    "tag": "yue-Hant",
+    "native": "粵語",
+    "dir": "ltr"
+  },
+  {
+    "route": "ko",
+    "tag": "ko",
+    "native": "한국어",
+    "dir": "ltr"
+  },
+  {
+    "route": "ach",
+    "tag": "ach",
+    "native": "Acholi",
+    "dir": "ltr"
+  },
+  {
+    "route": "aa",
+    "tag": "aa",
+    "native": "Qafar",
+    "dir": "ltr"
+  },
+  {
+    "route": "af",
+    "tag": "af",
+    "native": "Afrikaans",
+    "dir": "ltr"
+  },
+  {
+    "route": "sq",
+    "tag": "sq",
+    "native": "shqip",
+    "dir": "ltr"
+  },
+  {
+    "route": "alz",
+    "tag": "alz",
+    "native": "Alur",
+    "dir": "ltr"
+  },
+  {
+    "route": "am",
+    "tag": "am",
+    "native": "አማርኛ",
+    "dir": "ltr"
+  },
+  {
+    "route": "ar",
+    "tag": "ar",
+    "native": "العربية",
+    "dir": "rtl"
+  },
+  {
+    "route": "hy",
+    "tag": "hy",
+    "native": "հայերեն",
+    "dir": "ltr"
+  },
+  {
+    "route": "az",
+    "tag": "az",
+    "native": "azərbaycan",
+    "dir": "ltr"
+  },
+  {
+    "route": "bm",
+    "tag": "bm",
+    "native": "bamanakan",
+    "dir": "ltr"
+  },
+  {
+    "route": "bci",
+    "tag": "bci",
+    "native": "Baɔlɛ .",
+    "dir": "ltr"
+  },
+  {
+    "route": "bts",
+    "tag": "bts",
+    "native": "Batak Simalungun",
+    "dir": "ltr"
+  },
+  {
+    "route": "be",
+    "tag": "be",
+    "native": "беларуская",
+    "dir": "ltr"
+  },
+  {
+    "route": "bn",
+    "tag": "bn",
+    "native": "বাংলা",
+    "dir": "ltr"
+  },
+  {
+    "route": "bew",
+    "tag": "bew",
+    "native": "Betawi",
+    "dir": "ltr"
+  },
+  {
+    "route": "bik",
+    "tag": "bik",
+    "native": "Bikol",
+    "dir": "ltr"
+  },
+  {
+    "route": "bs",
+    "tag": "bs",
+    "native": "bosanski",
+    "dir": "ltr"
+  },
+  {
+    "route": "br",
+    "tag": "br",
+    "native": "brezhoneg",
+    "dir": "ltr"
+  },
+  {
+    "route": "bg",
+    "tag": "bg",
+    "native": "български",
+    "dir": "ltr"
+  },
+  {
+    "route": "bua",
+    "tag": "bua",
+    "native": "буряад",
+    "dir": "ltr"
+  },
+  {
+    "route": "ceb",
+    "tag": "ceb",
+    "native": "Cebuano",
+    "dir": "ltr"
+  },
+  {
+    "route": "ch",
+    "tag": "ch",
+    "native": "Chamorro",
+    "dir": "ltr"
+  },
+  {
+    "route": "ny",
+    "tag": "ny",
+    "native": "Chichewa",
+    "dir": "ltr"
+  },
+  {
+    "route": "cv",
+    "tag": "cv",
+    "native": "чӑваш чӗлхи",
+    "dir": "ltr"
+  },
+  {
+    "route": "co",
+    "tag": "co",
+    "native": "Corsu",
+    "dir": "ltr"
+  },
+  {
+    "route": "hr",
+    "tag": "hr",
+    "native": "hrvatski",
+    "dir": "ltr"
+  },
+  {
+    "route": "cs",
+    "tag": "cs",
+    "native": "čeština",
+    "dir": "ltr"
+  },
+  {
+    "route": "da",
+    "tag": "da",
+    "native": "dansk",
+    "dir": "ltr"
+  },
+  {
+    "route": "dov",
+    "tag": "dov",
+    "native": "Dombe",
+    "dir": "ltr"
+  },
+  {
+    "route": "dyu",
+    "tag": "dyu",
+    "native": "Diyula",
+    "dir": "ltr"
+  },
+  {
+    "route": "eo",
+    "tag": "eo",
+    "native": "Esperanto",
+    "dir": "ltr"
+  },
+  {
+    "route": "et",
+    "tag": "et",
+    "native": "eesti",
+    "dir": "ltr"
+  },
+  {
+    "route": "ee",
+    "tag": "ee",
+    "native": "eʋegbe",
+    "dir": "ltr"
+  },
+  {
+    "route": "fil",
+    "tag": "fil",
+    "native": "Filipino",
+    "dir": "ltr"
+  },
+  {
+    "route": "fi",
+    "tag": "fi",
+    "native": "suomi",
+    "dir": "ltr"
+  },
+  {
+    "route": "fon",
+    "tag": "fon",
+    "native": "Fɔn",
+    "dir": "ltr"
+  },
+  {
+    "route": "fr-CA",
+    "tag": "fr-CA",
+    "native": "français canadien",
+    "dir": "ltr"
+  },
+  {
+    "route": "fy",
+    "tag": "fy",
+    "native": "Frysk",
+    "dir": "ltr"
+  },
+  {
+    "route": "gl",
+    "tag": "gl",
+    "native": "galego",
+    "dir": "ltr"
+  },
+  {
+    "route": "ka",
+    "tag": "ka",
+    "native": "ქართული",
+    "dir": "ltr"
+  },
+  {
+    "route": "el",
+    "tag": "el",
+    "native": "Ελληνικά",
+    "dir": "ltr"
+  },
+  {
+    "route": "gu",
+    "tag": "gu",
+    "native": "ગુજરાતી",
+    "dir": "ltr"
+  },
+  {
+    "route": "ht",
+    "tag": "ht",
+    "native": "Kreyòl ayisyen",
+    "dir": "ltr"
+  },
+  {
+    "route": "cnh",
+    "tag": "cnh",
+    "native": "Hakha Chin",
+    "dir": "ltr"
+  },
+  {
+    "route": "ha",
+    "tag": "ha",
+    "native": "Hausa",
+    "dir": "ltr"
+  },
+  {
+    "route": "haw",
+    "tag": "haw",
+    "native": "ʻŌlelo Hawaiʻi",
+    "dir": "ltr"
+  },
+  {
+    "route": "he",
+    "tag": "he",
+    "native": "עברית",
+    "dir": "rtl"
+  },
+  {
+    "route": "hil",
+    "tag": "hil",
+    "native": "Hiligaynon",
+    "dir": "ltr"
+  },
+  {
+    "route": "hi",
+    "tag": "hi",
+    "native": "हिन्दी",
+    "dir": "ltr"
+  },
+  {
+    "route": "hmn",
+    "tag": "hmn",
+    "native": "hmoob",
+    "dir": "ltr"
+  },
+  {
+    "route": "hu",
+    "tag": "hu",
+    "native": "magyar",
+    "dir": "ltr"
+  },
+  {
+    "route": "is",
+    "tag": "is",
+    "native": "íslenska",
+    "dir": "ltr"
+  },
+  {
+    "route": "ilo",
+    "tag": "ilo",
+    "native": "Ilocano",
+    "dir": "ltr"
+  },
+  {
+    "route": "id",
+    "tag": "id",
+    "native": "Indonesia",
+    "dir": "ltr"
+  },
+  {
+    "route": "ga",
+    "tag": "ga",
+    "native": "Gaeilge",
+    "dir": "ltr"
+  },
+  {
+    "route": "jv",
+    "tag": "jv",
+    "native": "Jawa",
+    "dir": "ltr"
+  },
+  {
+    "route": "kn",
+    "tag": "kn",
+    "native": "ಕನ್ನಡ",
+    "dir": "ltr"
+  },
+  {
+    "route": "pam",
+    "tag": "pam",
+    "native": "Kapampangan",
+    "dir": "ltr"
+  },
+  {
+    "route": "kk",
+    "tag": "kk",
+    "native": "қазақ тілі",
+    "dir": "ltr"
+  },
+  {
+    "route": "km",
+    "tag": "km",
+    "native": "ខ្មែរ",
+    "dir": "ltr"
+  },
+  {
+    "route": "gom",
+    "tag": "gom",
+    "native": "कोंकणी",
+    "dir": "ltr"
+  },
+  {
+    "route": "kri",
+    "tag": "kri",
+    "native": "Krio, we de na di wɔl",
+    "dir": "ltr"
+  },
+  {
+    "route": "ku",
+    "tag": "ku",
+    "native": "kurdî (kurmancî)",
+    "dir": "ltr"
+  },
+  {
+    "route": "ckb",
+    "tag": "ckb",
+    "native": "کوردیی ناوەندی",
+    "dir": "rtl"
+  },
+  {
+    "route": "ky",
+    "tag": "ky",
+    "native": "кыргызча",
+    "dir": "ltr"
+  },
+  {
+    "route": "lo",
+    "tag": "lo",
+    "native": "ລາວ",
+    "dir": "ltr"
+  },
+  {
+    "route": "ltg",
+    "tag": "ltg",
+    "native": "Latgalīšu .",
+    "dir": "ltr"
+  },
+  {
+    "route": "lv",
+    "tag": "lv",
+    "native": "latviešu",
+    "dir": "ltr"
+  },
+  {
+    "route": "li",
+    "tag": "li",
+    "native": "Limburges",
+    "dir": "ltr"
+  },
+  {
+    "route": "ln",
+    "tag": "ln",
+    "native": "lingála",
+    "dir": "ltr"
+  },
+  {
+    "route": "lt",
+    "tag": "lt",
+    "native": "lietuvių",
+    "dir": "ltr"
+  },
+  {
+    "route": "lg",
+    "tag": "lg",
+    "native": "Luganda",
+    "dir": "ltr"
+  },
+  {
+    "route": "lb",
+    "tag": "lb",
+    "native": "Lëtzebuergesch",
+    "dir": "ltr"
+  },
+  {
+    "route": "mk",
+    "tag": "mk",
+    "native": "македонски",
+    "dir": "ltr"
+  },
+  {
+    "route": "mad",
+    "tag": "mad",
+    "native": "Bhâsa Madhurâ",
+    "dir": "ltr"
+  },
+  {
+    "route": "mak",
+    "tag": "mak",
+    "native": "Makassar",
+    "dir": "ltr"
+  },
+  {
+    "route": "mg",
+    "tag": "mg",
+    "native": "Malagasy",
+    "dir": "ltr"
+  },
+  {
+    "route": "ms",
+    "tag": "ms",
+    "native": "Melayu",
+    "dir": "ltr"
+  },
+  {
+    "route": "ms-Arab",
+    "tag": "ms-Arab",
+    "native": "ملايو ﴿جاوي﴾",
+    "dir": "rtl"
+  },
+  {
+    "route": "ml",
+    "tag": "ml",
+    "native": "മലയാളം",
+    "dir": "ltr"
+  },
+  {
+    "route": "mam",
+    "tag": "mam",
+    "native": "Mam",
+    "dir": "ltr"
+  },
+  {
+    "route": "mi",
+    "tag": "mi",
+    "native": "Māori",
+    "dir": "ltr"
+  },
+  {
+    "route": "mr",
+    "tag": "mr",
+    "native": "मराठी",
+    "dir": "ltr"
+  },
+  {
+    "route": "mh",
+    "tag": "mh",
+    "native": "Ri-Ṃajeḷ",
+    "dir": "ltr"
+  },
+  {
+    "route": "mfe",
+    "tag": "mfe",
+    "native": "kreol morisien",
+    "dir": "ltr"
+  },
+  {
+    "route": "chm",
+    "tag": "chm",
+    "native": "Луговой марий",
+    "dir": "ltr"
+  },
+  {
+    "route": "lus",
+    "tag": "lus",
+    "native": "Mizo",
+    "dir": "ltr"
+  },
+  {
+    "route": "mn",
+    "tag": "mn",
+    "native": "монгол",
+    "dir": "ltr"
+  },
+  {
+    "route": "nhe",
+    "tag": "nhe",
+    "native": "Nahuatl (Huasteca Oriental)",
+    "dir": "ltr"
+  },
+  {
+    "route": "nr",
+    "tag": "nr",
+    "native": "IsiNdebele (Sewula)",
+    "dir": "ltr"
+  },
+  {
+    "route": "ne",
+    "tag": "ne",
+    "native": "नेपाली",
+    "dir": "ltr"
+  },
+  {
+    "route": "no",
+    "tag": "no",
+    "native": "norsk",
+    "dir": "ltr"
+  },
+  {
+    "route": "oc",
+    "tag": "oc",
+    "native": "occitan",
+    "dir": "ltr"
+  },
+  {
+    "route": "om",
+    "tag": "om",
+    "native": "Oromoo",
+    "dir": "ltr"
+  },
+  {
+    "route": "os",
+    "tag": "os",
+    "native": "ирон",
+    "dir": "ltr"
+  },
+  {
+    "route": "pag",
+    "tag": "pag",
+    "native": "Pangasinan",
+    "dir": "ltr"
+  },
+  {
+    "route": "pap",
+    "tag": "pap",
+    "native": "Papiamentu",
+    "dir": "ltr"
+  },
+  {
+    "route": "ps",
+    "tag": "ps",
+    "native": "پښتو",
+    "dir": "rtl"
+  },
+  {
+    "route": "fa",
+    "tag": "fa",
+    "native": "فارسی",
+    "dir": "rtl"
+  },
+  {
+    "route": "pl",
+    "tag": "pl",
+    "native": "polski",
+    "dir": "ltr"
+  },
+  {
+    "route": "pa",
+    "tag": "pa-Guru",
+    "native": "ਪੰਜਾਬੀ (ਗੁਰਮੁਖੀ)",
+    "dir": "ltr"
+  },
+  {
+    "route": "rom",
+    "tag": "rom",
+    "native": "Romani",
+    "dir": "ltr"
+  },
+  {
+    "route": "ro",
+    "tag": "ro",
+    "native": "română",
+    "dir": "ltr"
+  },
+  {
+    "route": "se",
+    "tag": "se",
+    "native": "davvisámegiella",
+    "dir": "ltr"
+  },
+  {
+    "route": "sm",
+    "tag": "sm",
+    "native": "Samoa",
+    "dir": "ltr"
+  },
+  {
+    "route": "sa",
+    "tag": "sa",
+    "native": "संस्कृत भाषा",
+    "dir": "ltr"
+  },
+  {
+    "route": "gd",
+    "tag": "gd",
+    "native": "Gàidhlig",
+    "dir": "ltr"
+  },
+  {
+    "route": "nso",
+    "tag": "nso",
+    "native": "Sesotho sa Leboa",
+    "dir": "ltr"
+  },
+  {
+    "route": "st",
+    "tag": "st",
+    "native": "Sesotho",
+    "dir": "ltr"
+  },
+  {
+    "route": "sd",
+    "tag": "sd",
+    "native": "سنڌي",
+    "dir": "rtl"
+  },
+  {
+    "route": "si",
+    "tag": "si",
+    "native": "සිංහල",
+    "dir": "ltr"
+  },
+  {
+    "route": "sk",
+    "tag": "sk",
+    "native": "slovenčina",
+    "dir": "ltr"
+  },
+  {
+    "route": "sl",
+    "tag": "sl",
+    "native": "slovenščina",
+    "dir": "ltr"
+  },
+  {
+    "route": "so",
+    "tag": "so",
+    "native": "Soomaali",
+    "dir": "ltr"
+  },
+  {
+    "route": "su",
+    "tag": "su",
+    "native": "Basa Sunda",
+    "dir": "ltr"
+  },
+  {
+    "route": "sw",
+    "tag": "sw",
+    "native": "Kiswahili",
+    "dir": "ltr"
+  },
+  {
+    "route": "sv",
+    "tag": "sv",
+    "native": "svenska",
+    "dir": "ltr"
+  },
+  {
+    "route": "tg",
+    "tag": "tg",
+    "native": "тоҷикӣ",
+    "dir": "ltr"
+  },
+  {
+    "route": "ta",
+    "tag": "ta",
+    "native": "தமிழ்",
+    "dir": "ltr"
+  },
+  {
+    "route": "te",
+    "tag": "te",
+    "native": "తెలుగు",
+    "dir": "ltr"
+  },
+  {
+    "route": "tet",
+    "tag": "tet",
+    "native": "Tetum .",
+    "dir": "ltr"
+  },
+  {
+    "route": "th",
+    "tag": "th",
+    "native": "ไทย",
+    "dir": "ltr"
+  },
+  {
+    "route": "bo",
+    "tag": "bo",
+    "native": "བོད་སྐད་",
+    "dir": "ltr"
+  },
+  {
+    "route": "ti",
+    "tag": "ti",
+    "native": "ትግርኛ",
+    "dir": "ltr"
+  },
+  {
+    "route": "tpi",
+    "tag": "tpi",
+    "native": "Tok Pisin",
+    "dir": "ltr"
+  },
+  {
+    "route": "to",
+    "tag": "to",
+    "native": "lea fakatonga",
+    "dir": "ltr"
+  },
+  {
+    "route": "lua",
+    "tag": "lua",
+    "native": "Tshiluba",
+    "dir": "ltr"
+  },
+  {
+    "route": "ts",
+    "tag": "ts",
+    "native": "Vatsonga",
+    "dir": "ltr"
+  },
+  {
+    "route": "tr",
+    "tag": "tr",
+    "native": "Türkçe",
+    "dir": "ltr"
+  },
+  {
+    "route": "tyv",
+    "tag": "tyv",
+    "native": "Тыва",
+    "dir": "ltr"
+  },
+  {
+    "route": "ak",
+    "tag": "ak",
+    "native": "Akan",
+    "dir": "ltr"
+  },
+  {
+    "route": "udm",
+    "tag": "udm",
+    "native": "Удмурт",
+    "dir": "ltr"
+  },
+  {
+    "route": "uk",
+    "tag": "uk",
+    "native": "українська",
+    "dir": "ltr"
+  },
+  {
+    "route": "uz",
+    "tag": "uz",
+    "native": "o‘zbek",
+    "dir": "ltr"
+  },
+  {
+    "route": "vec",
+    "tag": "vec",
+    "native": "veneto",
+    "dir": "ltr"
+  },
+  {
+    "route": "vi",
+    "tag": "vi",
+    "native": "Tiếng Việt",
+    "dir": "ltr"
+  },
+  {
+    "route": "cy",
+    "tag": "cy",
+    "native": "Cymraeg",
+    "dir": "ltr"
+  },
+  {
+    "route": "xh",
+    "tag": "xh",
+    "native": "IsiXhosa",
+    "dir": "ltr"
+  },
+  {
+    "route": "sah",
+    "tag": "sah",
+    "native": "саха тыла",
+    "dir": "ltr"
+  },
+  {
+    "route": "yo",
+    "tag": "yo",
+    "native": "Èdè Yorùbá",
+    "dir": "ltr"
+  },
+  {
+    "route": "yua",
+    "tag": "yua",
+    "native": "Maaya Yucateca",
+    "dir": "ltr"
+  },
+  {
+    "route": "zu",
+    "tag": "zu",
+    "native": "isiZulu",
+    "dir": "ltr"
+  },
+  {
+    "route": "brx",
+    "tag": "brx",
+    "native": "बर’",
+    "dir": "ltr"
+  },
+  {
+    "route": "dsb",
+    "tag": "dsb",
+    "native": "dolnoserbšćina",
+    "dir": "ltr"
+  },
+  {
+    "route": "hne",
+    "tag": "hne",
+    "native": "छत्तीसगढ़ी",
+    "dir": "ltr"
+  },
+  {
+    "route": "hsb",
+    "tag": "hsb",
+    "native": "hornjoserbšćina",
+    "dir": "ltr"
+  },
+  {
+    "route": "ikt",
+    "tag": "ikt",
+    "native": "Inuinnaqtun",
+    "dir": "ltr"
+  },
+  {
+    "route": "mww",
+    "tag": "mww",
+    "native": "Hmoob Daw",
+    "dir": "ltr"
+  },
+  {
+    "route": "otq",
+    "tag": "otq",
+    "native": "Hingar ñhöñhö",
+    "dir": "ltr"
+  },
+  {
+    "route": "tlh-Latn",
+    "tag": "tlh-Latn",
+    "native": "tlhIngan Hol (latin)",
+    "dir": "ltr"
+  },
+  {
+    "route": "arz",
+    "tag": "arz",
+    "native": "العربية المصرية",
+    "dir": "rtl"
+  },
+  {
+    "route": "nn",
+    "tag": "nn",
+    "native": "norsk nynorsk",
+    "dir": "ltr"
+  },
+  {
+    "route": "sc",
+    "tag": "sc",
+    "native": "sardu",
+    "dir": "ltr"
+  },
+  {
+    "route": "sr-Latn",
+    "tag": "sr-Latn",
+    "native": "srpski (latinica)",
+    "dir": "ltr"
+  },
+  {
+    "route": "ydd",
+    "tag": "ydd",
+    "native": "ייִדיש",
+    "dir": "rtl"
+  }
+]

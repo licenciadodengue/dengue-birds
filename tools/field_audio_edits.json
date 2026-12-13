@@ -1,0 +1,528 @@
+{
+  "edition": "0.2.1",
+  "input_bank_sha256": "495cc638d75c0e8e96291d8c0041e29c7c1cd41f8793d1d6447ca0ebd9c6e6dc",
+  "input": "Fuentes/material/Dengue Birds input.bank or Windows-x64/Dengue Birds.bank inside Dengue-Birds-0.2.0-Windows-x64.zip",
+  "time_reference": "start_frame is counted from frame 0 of the identified 0.2.0 PCM16 voice. Each full recording is cyclically rotated; original levels and intervals are retained.",
+  "edits": [
+    {
+      "id": "actitis-macularius",
+      "sample_rate": 32000,
+      "frames": 47680,
+      "start_frame": 19042,
+      "edge_fade_ms": 2,
+      "selection": "Middle whistle in the three-call sequence."
+    },
+    {
+      "id": "alcedo-atthis",
+      "sample_rate": 44100,
+      "frames": 93448,
+      "start_frame": 84478,
+      "edge_fade_ms": 2,
+      "selection": "Last full high whistle, followed by the entire earlier sequence on wrap."
+    },
+    {
+      "id": "anhinga-anhinga",
+      "sample_rate": 32000,
+      "frames": 52160,
+      "start_frame": 9699,
+      "edge_fade_ms": 2,
+      "selection": "Strong sustained call in the first half of the phrase."
+    },
+    {
+      "id": "anthus-rubescens",
+      "sample_rate": 32000,
+      "frames": 35520,
+      "start_frame": 24479,
+      "edge_fade_ms": 2,
+      "selection": "Third, strongest inflection of the descending figure; earlier syllables return on wrap."
+    },
+    {
+      "id": "antigone-canadensis",
+      "sample_rate": 32000,
+      "frames": 167520,
+      "start_frame": 15224,
+      "edge_fade_ms": 2,
+      "selection": "Strong voiced crane call in the long sequence."
+    },
+    {
+      "id": "ara-ararauna",
+      "sample_rate": 44100,
+      "frames": 53714,
+      "start_frame": 29477,
+      "edge_fade_ms": 2,
+      "selection": "Voiced central macaw squawk, retaining the surrounding answers."
+    },
+    {
+      "id": "branta-canadensis",
+      "sample_rate": 32000,
+      "frames": 19136,
+      "start_frame": 2970,
+      "edge_fade_ms": 2,
+      "selection": "Body of the first honk; the second honk follows."
+    },
+    {
+      "id": "bubo-bubo",
+      "sample_rate": 44100,
+      "frames": 25225,
+      "start_frame": 6501,
+      "edge_fade_ms": 2,
+      "selection": "Stable low crest of the eagle-owl hoot."
+    },
+    {
+      "id": "cacatua-galerita",
+      "sample_rate": 44100,
+      "frames": 41498,
+      "start_frame": 6727,
+      "edge_fade_ms": 2,
+      "selection": "Harmonic crest of the first cockatoo call."
+    },
+    {
+      "id": "cardellina-pusilla",
+      "sample_rate": 32000,
+      "frames": 55584,
+      "start_frame": 26848,
+      "edge_fade_ms": 2,
+      "selection": "Accented syllable within the repeated trill."
+    },
+    {
+      "id": "catharus-guttatus",
+      "sample_rate": 32000,
+      "frames": 28480,
+      "start_frame": 5025,
+      "edge_fade_ms": 2,
+      "selection": "Full-bodied opening whistle with its succeeding notes."
+    },
+    {
+      "id": "catharus-ustulatus",
+      "sample_rate": 32000,
+      "frames": 10432,
+      "start_frame": 4414,
+      "edge_fade_ms": 2,
+      "selection": "Sustained whistle from the reviewed complete call."
+    },
+    {
+      "id": "charadrius-vociferus",
+      "sample_rate": 32000,
+      "frames": 32640,
+      "start_frame": 17601,
+      "edge_fade_ms": 2,
+      "selection": "Central accented plover syllable."
+    },
+    {
+      "id": "colaptes-auratus",
+      "sample_rate": 32000,
+      "frames": 8800,
+      "start_frame": 2367,
+      "edge_fade_ms": 2,
+      "selection": "Main pulse of the complete woodpecker phrase."
+    },
+    {
+      "id": "contopus-cooperi",
+      "sample_rate": 32000,
+      "frames": 22272,
+      "start_frame": 2559,
+      "edge_fade_ms": 2,
+      "selection": "High-energy portion of the first whistle pair."
+    },
+    {
+      "id": "contopus-sordidulus",
+      "sample_rate": 32000,
+      "frames": 18432,
+      "start_frame": 1119,
+      "edge_fade_ms": 2,
+      "selection": "Rising glissando at the head of the call."
+    },
+    {
+      "id": "corthylio-calendula",
+      "sample_rate": 32000,
+      "frames": 85440,
+      "start_frame": 64513,
+      "edge_fade_ms": 2,
+      "selection": "Accented second section, retaining the preceding trill in the cycle."
+    },
+    {
+      "id": "corvus-brachyrhynchos",
+      "sample_rate": 32000,
+      "frames": 45984,
+      "start_frame": 994,
+      "edge_fade_ms": 2,
+      "selection": "Body of the first harmonic caw."
+    },
+    {
+      "id": "corvus-corax",
+      "sample_rate": 32000,
+      "frames": 69760,
+      "start_frame": 28932,
+      "edge_fade_ms": 2,
+      "selection": "Resonant middle caw in the three-call sequence."
+    },
+    {
+      "id": "cuculus-canorus",
+      "sample_rate": 44100,
+      "frames": 25270,
+      "start_frame": 2609,
+      "edge_fade_ms": 2,
+      "selection": "First, louder note of the characteristic two-note cuckoo phrase."
+    },
+    {
+      "id": "cyanocitta-stelleri",
+      "sample_rate": 32000,
+      "frames": 19072,
+      "start_frame": 7840,
+      "edge_fade_ms": 2,
+      "selection": "Sustained energy of the jay alarm syllable."
+    },
+    {
+      "id": "cygnus-olor",
+      "sample_rate": 44100,
+      "frames": 16449,
+      "start_frame": 5065,
+      "edge_fade_ms": 2,
+      "selection": "First rising swan call at its strongest harmonic cluster."
+    },
+    {
+      "id": "dacelo-novaeguineae",
+      "sample_rate": 44100,
+      "frames": 128816,
+      "start_frame": 20278,
+      "edge_fade_ms": 2,
+      "selection": "Emphasized pulse within the repeated laughing call."
+    },
+    {
+      "id": "dryobates-pubescens",
+      "sample_rate": 32000,
+      "frames": 66912,
+      "start_frame": 20640,
+      "edge_fade_ms": 2,
+      "selection": "Pronounced pulse in the accelerating series."
+    },
+    {
+      "id": "empidonax-alnorum",
+      "sample_rate": 32000,
+      "frames": 97440,
+      "start_frame": 24127,
+      "edge_fade_ms": 2,
+      "selection": "Strong syllable in the continuous song."
+    },
+    {
+      "id": "eudocimus-ruber",
+      "sample_rate": 44100,
+      "frames": 167977,
+      "start_frame": 17871,
+      "edge_fade_ms": 2,
+      "selection": "Strong second honk of the repeated ibis calls."
+    },
+    {
+      "id": "euphagus-cyanocephalus",
+      "sample_rate": 32000,
+      "frames": 28800,
+      "start_frame": 1854,
+      "edge_fade_ms": 2,
+      "selection": "Full-bodied early harmonic syllable."
+    },
+    {
+      "id": "gallinago-delicata",
+      "sample_rate": 32000,
+      "frames": 64928,
+      "start_frame": 57408,
+      "edge_fade_ms": 2,
+      "selection": "Final strong pulse, returning to the beginning of the regular series."
+    },
+    {
+      "id": "haliaeetus-leucocephalus",
+      "sample_rate": 32000,
+      "frames": 58720,
+      "start_frame": 14845,
+      "edge_fade_ms": 2,
+      "selection": "Earlier of two comparably strong eagle calls."
+    },
+    {
+      "id": "hirundo-rustica",
+      "sample_rate": 32000,
+      "frames": 28096,
+      "start_frame": 21854,
+      "edge_fade_ms": 2,
+      "selection": "Stronger second syllable of the connected pair; both remain in the cycle."
+    },
+    {
+      "id": "junco-hyemalis",
+      "sample_rate": 32000,
+      "frames": 56512,
+      "start_frame": 13088,
+      "edge_fade_ms": 2,
+      "selection": "One complete accented trill pulse."
+    },
+    {
+      "id": "leuconotopicus-villosus",
+      "sample_rate": 32000,
+      "frames": 4448,
+      "start_frame": 1024,
+      "edge_fade_ms": 2,
+      "selection": "Core of the short call; retain its release."
+    },
+    {
+      "id": "megaceryle-alcyon",
+      "sample_rate": 32000,
+      "frames": 48608,
+      "start_frame": 11552,
+      "edge_fade_ms": 2,
+      "selection": "Percussive doublet in the first rattling series."
+    },
+    {
+      "id": "meleagris-gallopavo",
+      "sample_rate": 32000,
+      "frames": 32768,
+      "start_frame": 2685,
+      "edge_fade_ms": 2,
+      "selection": "Strong early pulse in the gobble."
+    },
+    {
+      "id": "melospiza-melodia",
+      "sample_rate": 32000,
+      "frames": 71712,
+      "start_frame": 19648,
+      "edge_fade_ms": 2,
+      "selection": "Distinct accented song syllable."
+    },
+    {
+      "id": "nucifraga-columbiana",
+      "sample_rate": 32000,
+      "frames": 80544,
+      "start_frame": 21502,
+      "edge_fade_ms": 2,
+      "selection": "Broad voiced crest within the call sequence."
+    },
+    {
+      "id": "pandion-haliaetus",
+      "sample_rate": 32000,
+      "frames": 102592,
+      "start_frame": 96062,
+      "edge_fade_ms": 2,
+      "selection": "Late, bright three-kilohertz call; retain the preceding series on wrap."
+    },
+    {
+      "id": "passerculus-sandwichensis",
+      "sample_rate": 32000,
+      "frames": 69152,
+      "start_frame": 40350,
+      "edge_fade_ms": 2,
+      "selection": "Emphasized note in the latter half of the song."
+    },
+    {
+      "id": "pavo-cristatus",
+      "sample_rate": 44100,
+      "frames": 37618,
+      "start_frame": 4761,
+      "edge_fade_ms": 2,
+      "selection": "Harmonic crest of the peacock call, before its long resonant tail."
+    },
+    {
+      "id": "phalaenoptilus-nuttallii",
+      "sample_rate": 32000,
+      "frames": 15264,
+      "start_frame": 9379,
+      "edge_fade_ms": 2,
+      "selection": "Stronger second low note; retain the two-note rhythm."
+    },
+    {
+      "id": "pheucticus-melanocephalus",
+      "sample_rate": 32000,
+      "frames": 91776,
+      "start_frame": 76290,
+      "edge_fade_ms": 2,
+      "selection": "Strong second note in the descending phrase."
+    },
+    {
+      "id": "phoenicopterus-ruber",
+      "sample_rate": 44100,
+      "frames": 80703,
+      "start_frame": 67277,
+      "edge_fade_ms": 2,
+      "selection": "Accented voiced group call near the end of the sequence."
+    },
+    {
+      "id": "pica-hudsonia",
+      "sample_rate": 32000,
+      "frames": 28800,
+      "start_frame": 10208,
+      "edge_fade_ms": 2,
+      "selection": "Resonant pulse within the group of four."
+    },
+    {
+      "id": "piranga-ludoviciana",
+      "sample_rate": 32000,
+      "frames": 165312,
+      "start_frame": 58146,
+      "edge_fade_ms": 2,
+      "selection": "First accented stroke of the double syllable."
+    },
+    {
+      "id": "poecile-gambeli",
+      "sample_rate": 32000,
+      "frames": 46944,
+      "start_frame": 10880,
+      "edge_fade_ms": 2,
+      "selection": "Strong syllable near the front of the phrase."
+    },
+    {
+      "id": "pterodroma-sandwichensis",
+      "sample_rate": 32000,
+      "frames": 92992,
+      "start_frame": 33280,
+      "edge_fade_ms": 2,
+      "selection": "Sustained harmonic core of the petrel call."
+    },
+    {
+      "id": "ramphastos-toco",
+      "sample_rate": 44100,
+      "frames": 94948,
+      "start_frame": 41839,
+      "edge_fade_ms": 2,
+      "selection": "Resonant middle croak, retaining all three spaced calls."
+    },
+    {
+      "id": "regulus-satrapa",
+      "sample_rate": 32000,
+      "frames": 52768,
+      "start_frame": 25696,
+      "edge_fade_ms": 2,
+      "selection": "Clear high-energy song syllable."
+    },
+    {
+      "id": "rhea-americana",
+      "sample_rate": 44100,
+      "frames": 130536,
+      "start_frame": 3649,
+      "edge_fade_ms": 2,
+      "selection": "Full-bodied early portion of the juvenile descending whistle."
+    },
+    {
+      "id": "selasphorus-platycercus",
+      "sample_rate": 32000,
+      "frames": 30656,
+      "start_frame": 14815,
+      "edge_fade_ms": 2,
+      "selection": "Stronger mid-phrase pulse with the surrounding buzz intact."
+    },
+    {
+      "id": "setophaga-coronata",
+      "sample_rate": 32000,
+      "frames": 47264,
+      "start_frame": 23777,
+      "edge_fade_ms": 2,
+      "selection": "Emphatic pitched syllable in the song."
+    },
+    {
+      "id": "sialia-currucoides",
+      "sample_rate": 32000,
+      "frames": 24640,
+      "start_frame": 862,
+      "edge_fade_ms": 2,
+      "selection": "Body of the first of two separated calls."
+    },
+    {
+      "id": "sitta-canadensis",
+      "sample_rate": 32000,
+      "frames": 108160,
+      "start_frame": 85728,
+      "edge_fade_ms": 2,
+      "selection": "Strong complete beat within the repeated phrase."
+    },
+    {
+      "id": "sitta-carolinensis",
+      "sample_rate": 32000,
+      "frames": 61536,
+      "start_frame": 37724,
+      "edge_fade_ms": 2,
+      "selection": "Voiced crest of the middle call sequence."
+    },
+    {
+      "id": "sitta-pygmaea",
+      "sample_rate": 32000,
+      "frames": 217120,
+      "start_frame": 182879,
+      "edge_fade_ms": 2,
+      "selection": "First strong note in the last run of calls."
+    },
+    {
+      "id": "spheniscus-magellanicus",
+      "sample_rate": 44100,
+      "frames": 39425,
+      "start_frame": 32909,
+      "edge_fade_ms": 2,
+      "selection": "Bright pitched second call, with the low rasp in the cycle."
+    },
+    {
+      "id": "spinus-pinus",
+      "sample_rate": 32000,
+      "frames": 51136,
+      "start_frame": 39551,
+      "edge_fade_ms": 2,
+      "selection": "Earlier of two consecutive, strong calls."
+    },
+    {
+      "id": "strix-occidentalis",
+      "sample_rate": 32000,
+      "frames": 88576,
+      "start_frame": 60254,
+      "edge_fade_ms": 2,
+      "selection": "Low harmonic in the second hoot."
+    },
+    {
+      "id": "sturnus-vulgaris",
+      "sample_rate": 32000,
+      "frames": 215520,
+      "start_frame": 179425,
+      "edge_fade_ms": 2,
+      "selection": "Broad raspy syllable in a recurring multi-note motif."
+    },
+    {
+      "id": "tachycineta-thalassina",
+      "sample_rate": 32000,
+      "frames": 62400,
+      "start_frame": 2497,
+      "edge_fade_ms": 2,
+      "selection": "Early sustained call in the swallow phrase."
+    },
+    {
+      "id": "theristicus-melanopis",
+      "sample_rate": 44100,
+      "frames": 27651,
+      "start_frame": 16942,
+      "edge_fade_ms": 2,
+      "selection": "Strong second call of the pair, including its harmonic tail."
+    },
+    {
+      "id": "troglodytes-aedon",
+      "sample_rate": 32000,
+      "frames": 85376,
+      "start_frame": 28287,
+      "edge_fade_ms": 2,
+      "selection": "Strong central wren song syllable."
+    },
+    {
+      "id": "turdus-migratorius",
+      "sample_rate": 32000,
+      "frames": 111520,
+      "start_frame": 101086,
+      "edge_fade_ms": 2,
+      "selection": "Pitched descending final note, continuing into the original phrase."
+    },
+    {
+      "id": "vanellus-chilensis",
+      "sample_rate": 44100,
+      "frames": 97814,
+      "start_frame": 25613,
+      "edge_fade_ms": 2,
+      "selection": "Strong third flight-call syllable of the eight-note series."
+    },
+    {
+      "id": "zonotrichia-leucophrys",
+      "sample_rate": 32000,
+      "frames": 64512,
+      "start_frame": 17854,
+      "edge_fade_ms": 2,
+      "selection": "Strong whistle after the start of the song."
+    }
+  ]
+}

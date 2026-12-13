@@ -1,0 +1,882 @@
+{
+  "es": {
+    "automatic": "Actualizar automáticamente",
+    "download": "Descargar plugin",
+    "close": "Cerrar"
+  },
+  "es-ES": {
+    "automatic": "Actualizar automáticamente",
+    "download": "Descargar plugin",
+    "close": "Cerrar"
+  },
+  "en": {
+    "automatic": "Update automatically",
+    "download": "Download plugin",
+    "close": "Close"
+  },
+  "ru": {
+    "automatic": "Обновлять автоматически",
+    "download": "Скачать плагин",
+    "close": "Закрыть"
+  },
+  "la": {
+    "automatic": "Automatice renovare",
+    "download": "Download plugin",
+    "close": "Close"
+  },
+  "ja": {
+    "automatic": "自動で更新する",
+    "download": "プラグインをダウンロード",
+    "close": "閉じる"
+  },
+  "it": {
+    "automatic": "Aggiorna automaticamente",
+    "download": "Scarica plug-in",
+    "close": "Chiudi"
+  },
+  "fr": {
+    "automatic": "Mettre à jour automatiquement",
+    "download": "Télécharger le plug-in",
+    "close": "Fermer"
+  },
+  "de": {
+    "automatic": "Automatisch aktualisieren",
+    "download": "Plugin herunterladen",
+    "close": "Schließen"
+  },
+  "nl": {
+    "automatic": "Automatisch bijwerken",
+    "download": "Plugin downloaden",
+    "close": "Sluiten"
+  },
+  "zh": {
+    "automatic": "自动更新",
+    "download": "下载插件",
+    "close": "关闭"
+  },
+  "zh-Hant": {
+    "automatic": "自動更新",
+    "download": "下載插件",
+    "close": "關閉"
+  },
+  "pt": {
+    "automatic": "Atualizar automaticamente",
+    "download": "Baixar plug-in",
+    "close": "Fechar"
+  },
+  "pt-PT": {
+    "automatic": "Atualizar automaticamente",
+    "download": "Baixar plug-in",
+    "close": "Fechar"
+  },
+  "ca": {
+    "automatic": "Actualitza automàticament",
+    "download": "Descarrega el connector",
+    "close": "Tancar"
+  },
+  "eu": {
+    "automatic": "Eguneratu automatikoki",
+    "download": "Deskargatu plugina",
+    "close": "Itxi"
+  },
+  "gn": {
+    "automatic": "Embopyahu ijehegui",
+    "download": "Emboguejy plugin",
+    "close": "Oñemboty"
+  },
+  "quz": {
+    "automatic": "Kikinmanta musuqyachiy",
+    "download": "Pluginta uraykachiy",
+    "close": "Wichqay"
+  },
+  "cmn-Hans": {
+    "automatic": "自动更新",
+    "download": "下载插件",
+    "close": "关闭"
+  },
+  "yue-Hant": {
+    "automatic": "自動更新",
+    "download": "下載外掛程式",
+    "close": "閂門"
+  },
+  "ko": {
+    "automatic": "자동으로 업데이트",
+    "download": "플러그인 다운로드",
+    "close": "닫기"
+  },
+  "ach": {
+    "automatic": "Yiki manyen pire kene",
+    "download": "Kwany gin ma ki keto iye",
+    "close": "Ceng"
+  },
+  "aa": {
+    "automatic": "Isih qusba ab",
+    "download": "culma oobis",
+    "close": "Alifa"
+  },
+  "af": {
+    "automatic": "Dateer outomaties op",
+    "download": "Laai inprop af",
+    "close": "Maak toe"
+  },
+  "sq": {
+    "automatic": "Përditëso automatikisht",
+    "download": "Shkarkoni shtojcën",
+    "close": "Mbylle"
+  },
+  "alz": {
+    "automatic": "Nwoŋ manyen pire kene",
+    "download": "Kwany plugin",
+    "close": "Cego"
+  },
+  "am": {
+    "automatic": "በራስ-ሰር አዘምን",
+    "download": "ተሰኪ አውርድ",
+    "close": "ዝጋ"
+  },
+  "ar": {
+    "automatic": "التحديث تلقائيًا",
+    "download": "تحميل البرنامج المساعد",
+    "close": "إغلاق"
+  },
+  "hy": {
+    "automatic": "Թարմացնել ինքնաբերաբար",
+    "download": "Ներբեռնեք plugin",
+    "close": "Փակել"
+  },
+  "az": {
+    "automatic": "Avtomatik yenilə",
+    "download": "Plugini yükləyin",
+    "close": "Bağlayın"
+  },
+  "bm": {
+    "automatic": "A kura a yɛrɛ ma",
+    "download": "Plugin telesarse",
+    "close": "Aw bɛ da tugu"
+  },
+  "bci": {
+    "automatic": "Fa i wun yɛ i fɛ",
+    "download": "Télécharger plugin",
+    "close": "Kaci"
+  },
+  "bts": {
+    "automatic": "Paimbaru sandiri",
+    "download": "Unduh plugin",
+    "close": "Tutup"
+  },
+  "be": {
+    "automatic": "Абнаўляць аўтаматычна",
+    "download": "Спампаваць плагін",
+    "close": "Зачыніць"
+  },
+  "bn": {
+    "automatic": "স্বয়ংক্রিয়ভাবে আপডেট করুন",
+    "download": "প্লাগইন ডাউনলোড করুন",
+    "close": "বন্ধ করুন"
+  },
+  "bew": {
+    "automatic": "Perbarui otomatis",
+    "download": "Unduh plugin",
+    "close": "Tutup"
+  },
+  "bik": {
+    "automatic": "Awtomatikong i-update",
+    "download": "I-download an plugin",
+    "close": "Isara"
+  },
+  "bs": {
+    "automatic": "Automatski ažuriraj",
+    "download": "Preuzmite dodatak",
+    "close": "Zatvori"
+  },
+  "br": {
+    "automatic": "Hizivaat ent emgefreek",
+    "download": "Pellgargañ an enlugellad",
+    "close": "Serriñ"
+  },
+  "bg": {
+    "automatic": "Автоматично обновяване",
+    "download": "Изтеглете плъгина",
+    "close": "Затворете"
+  },
+  "bua": {
+    "automatic": "Автоматаар шэнэлхэ",
+    "download": "Плагин татажа абаха",
+    "close": "Хааха"
+  },
+  "ceb": {
+    "automatic": "Awtomatikong i-update",
+    "download": "Pag-download sa plugin",
+    "close": "Duol"
+  },
+  "ch": {
+    "automatic": "Na’påra i nuebu na bersion ni’ maisa",
+    "download": "Na'hålom i plugin",
+    "close": "Na'suha"
+  },
+  "ny": {
+    "automatic": "Sinthani zokha",
+    "download": "Tsitsani pulogalamu yowonjezera",
+    "close": "Tsekani"
+  },
+  "cv": {
+    "automatic": "Автоматла ҫӗнет",
+    "download": "Скачать плагин",
+    "close": "Хуп"
+  },
+  "co": {
+    "automatic": "Aghjurnà in autumaticu",
+    "download": "Scaricate plugin",
+    "close": "Chiudi"
+  },
+  "hr": {
+    "automatic": "Automatski ažuriraj",
+    "download": "Preuzmite dodatak",
+    "close": "Zatvorite"
+  },
+  "cs": {
+    "automatic": "Aktualizovat automaticky",
+    "download": "Stáhnout plugin",
+    "close": "Zavřete"
+  },
+  "da": {
+    "automatic": "Opdater automatisk",
+    "download": "Download plugin",
+    "close": "Luk"
+  },
+  "dov": {
+    "automatic": "Gadziridza zvega",
+    "download": "Kopolola plugin",
+    "close": "Jala"
+  },
+  "dyu": {
+    "automatic": "A kura a yɛrɛ ma",
+    "download": "Plugin telesarse",
+    "close": "Datugu"
+  },
+  "eo": {
+    "automatic": "Ĝisdatigi aŭtomate",
+    "download": "Elŝutu kromaĵon",
+    "close": "Fermu"
+  },
+  "et": {
+    "automatic": "Värskenda automaatselt",
+    "download": "Download plugin",
+    "close": "Sule"
+  },
+  "ee": {
+    "automatic": "Wɔe yeyee le eɖokui si",
+    "download": "Tsɔ plugin la ƒe kɔpi",
+    "close": "Kloe"
+  },
+  "fil": {
+    "automatic": "Awtomatikong mag-update",
+    "download": "Mag-download ng plugin",
+    "close": "Isara"
+  },
+  "fi": {
+    "automatic": "Päivitä automaattisesti",
+    "download": "Lataa laajennus",
+    "close": "Sulje"
+  },
+  "fon": {
+    "automatic": "Yíyí yɔyɔ gbɔn éɖé",
+    "download": "Sɔ́ plugin ɔ dó",
+    "close": "Sú"
+  },
+  "fr-CA": {
+    "automatic": "Mettre à jour automatiquement",
+    "download": "Télécharger le plugiciel",
+    "close": "Fermer"
+  },
+  "fy": {
+    "automatic": "Automatysk bywurkje",
+    "download": "Download plugin",
+    "close": "Slút"
+  },
+  "gl": {
+    "automatic": "Actualizar automaticamente",
+    "download": "Descargar plugin",
+    "close": "Pechar"
+  },
+  "ka": {
+    "automatic": "ავტომატურად განახლება",
+    "download": "ჩამოტვირთეთ მოდული",
+    "close": "დახურეთ"
+  },
+  "el": {
+    "automatic": "Αυτόματη ενημέρωση",
+    "download": "Λήψη προσθήκης",
+    "close": "Κλείσιμο"
+  },
+  "gu": {
+    "automatic": "આપમેળે અપડેટ કરો",
+    "download": "પ્લગઇન ડાઉનલોડ કરો",
+    "close": "બંધ કરો"
+  },
+  "ht": {
+    "automatic": "Mete ajou otomatikman",
+    "download": "Telechaje plugin",
+    "close": "Fèmen"
+  },
+  "cnh": {
+    "automatic": "Amah tein a thar tuah",
+    "download": "Plugin download tuah",
+    "close": "Khar"
+  },
+  "ha": {
+    "automatic": "Sabunta ta atomatik",
+    "download": "Zazzage plugin",
+    "close": "Rufewa"
+  },
+  "haw": {
+    "automatic": "Hoʻohou ʻakomi",
+    "download": "Hoʻoiho i ka plugin",
+    "close": "Pani"
+  },
+  "he": {
+    "automatic": "לעדכן אוטומטית",
+    "download": "הורד תוסף",
+    "close": "סגור"
+  },
+  "hil": {
+    "automatic": "Awtomatiko nga i-update",
+    "download": "I-download ang plugin",
+    "close": "Magsira"
+  },
+  "hi": {
+    "automatic": "अपने आप अपडेट करें",
+    "download": "प्लगइन डाउनलोड करें",
+    "close": "बंद करें"
+  },
+  "hmn": {
+    "automatic": "Hloov kho nws tus kheej",
+    "download": "Download tau plugin",
+    "close": "Kaw"
+  },
+  "hu": {
+    "automatic": "Automatikus frissítés",
+    "download": "Töltse le a bővítményt",
+    "close": "Zárja be"
+  },
+  "is": {
+    "automatic": "Uppfæra sjálfkrafa",
+    "download": "Sækja viðbót",
+    "close": "Lokaðu"
+  },
+  "ilo": {
+    "automatic": "Awtomatiko nga ag-update",
+    "download": "I-download ti plugin",
+    "close": "Agserra"
+  },
+  "id": {
+    "automatic": "Perbarui otomatis",
+    "download": "Unduh plugin",
+    "close": "Tutup"
+  },
+  "ga": {
+    "automatic": "Nuashonraigh go huathoibríoch",
+    "download": "Íoslódáil plug-in",
+    "close": "Dún"
+  },
+  "jv": {
+    "automatic": "Anyari kanthi otomatis",
+    "download": "Ngundhuh plugin",
+    "close": "Nutup"
+  },
+  "kn": {
+    "automatic": "ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನವೀಕರಿಸಿ",
+    "download": "ಡೌನ್‌ಲೋಡ್ ಪ್ಲಗಿನ್",
+    "close": "ಮುಚ್ಚಿ"
+  },
+  "pam": {
+    "automatic": "Awtomatikung i-update",
+    "download": "I-download ing plugin",
+    "close": "Isara"
+  },
+  "kk": {
+    "automatic": "Автоматты түрде жаңарту",
+    "download": "Плагинді жүктеп алыңыз",
+    "close": "Жабу"
+  },
+  "km": {
+    "automatic": "ធ្វើបច្ចុប្បន្នភាពដោយស្វ័យប្រវត្តិ",
+    "download": "ទាញយកកម្មវិធីជំនួយ",
+    "close": "បិទ"
+  },
+  "gom": {
+    "automatic": "आपोआप अद्ययावत करात",
+    "download": "प्लगइन डाउनलोड करचें",
+    "close": "बंद करप"
+  },
+  "kri": {
+    "automatic": "Mek i ɔpdet insɛf",
+    "download": "Daunlod di plɔgin",
+    "close": "Klos"
+  },
+  "ku": {
+    "automatic": "Xweber nû bike",
+    "download": "Plugin dakêşin",
+    "close": "Girtin"
+  },
+  "ckb": {
+    "automatic": "نوێکردنەوەی خۆکار",
+    "download": "پێوەکراوەکە دابەزێنە",
+    "close": "داخستنی"
+  },
+  "ky": {
+    "automatic": "Автоматтык түрдө жаңыртуу",
+    "download": "Жүктөп алуу плагини",
+    "close": "Жабуу"
+  },
+  "lo": {
+    "automatic": "ອັບເດດອັດຕະໂນມັດ",
+    "download": "ດາວໂຫລດປລັກອິນ",
+    "close": "ປິດ"
+  },
+  "ltg": {
+    "automatic": "Automatiski atjaunynuot",
+    "download": "Lejupluodēt spraudni .",
+    "close": "Aizvērt"
+  },
+  "lv": {
+    "automatic": "Atjaunināt automātiski",
+    "download": "Lejupielādēt spraudni",
+    "close": "Aizveriet"
+  },
+  "li": {
+    "automatic": "Automatis bie-werke",
+    "download": "Download plugin",
+    "close": "Sluit"
+  },
+  "ln": {
+    "automatic": "Kozongisa sika yango moko",
+    "download": "Télécharger plugin",
+    "close": "Kokanga"
+  },
+  "lt": {
+    "automatic": "Atnaujinti automatiškai",
+    "download": "Atsisiųsti papildinį",
+    "close": "Uždaryti"
+  },
+  "lg": {
+    "automatic": "Okuzza obuggya kwokka",
+    "download": "Wano wefunire plugin",
+    "close": "Okuggalawo"
+  },
+  "lb": {
+    "automatic": "Automatesch aktualiséieren",
+    "download": "Download Plugin",
+    "close": "Zoumaachen"
+  },
+  "mk": {
+    "automatic": "Автоматско ажурирање",
+    "download": "Преземете го приклучокот",
+    "close": "Затвори"
+  },
+  "mad": {
+    "automatic": "Anyarè sacara otomatis",
+    "download": "download plugin",
+    "close": "Notop"
+  },
+  "mak": {
+    "automatic": "Perbarui otomatis",
+    "download": "Unduh plugin",
+    "close": "Tutu"
+  },
+  "mg": {
+    "automatic": "Havaozy ho azy",
+    "download": "Download plugin",
+    "close": "Akatona"
+  },
+  "ms": {
+    "automatic": "Kemas kini secara automatik",
+    "download": "Muat turun pemalam",
+    "close": "Tutup"
+  },
+  "ms-Arab": {
+    "automatic": "کماس کيني سچارا اوتوماتيک",
+    "download": "موات تورون ڤلڬن",
+    "close": "توتوڤ"
+  },
+  "ml": {
+    "automatic": "സ്വയമേവ അപ്‌ഡേറ്റ് ചെയ്യുക",
+    "download": "പ്ലഗിൻ ഡൗൺലോഡ് ചെയ്യുക",
+    "close": "അടയ്ക്കുക"
+  },
+  "mam": {
+    "automatic": "Tb’anil tk’ak’ te ttx’ixpu’n",
+    "download": "tz´el t-xo´na plugin",
+    "close": "tz´apin"
+  },
+  "mi": {
+    "automatic": "Whakahou aunoa",
+    "download": "Tikiake mono",
+    "close": "Kati"
+  },
+  "mr": {
+    "automatic": "आपोआप अपडेट करा",
+    "download": "प्लगइन डाउनलोड करा",
+    "close": "बंद करा"
+  },
+  "mh": {
+    "automatic": "Kōkāāl make",
+    "download": "Bōk plugin eo",
+    "close": "Kilōk"
+  },
+  "mfe": {
+    "automatic": "Met azour otomatikman",
+    "download": "Telesarz plugin",
+    "close": "Ferme"
+  },
+  "chm": {
+    "automatic": "Автоматла уэмдаш",
+    "download": "Скачать плагин",
+    "close": "Петыраш"
+  },
+  "lus": {
+    "automatic": "Amah a in update ang",
+    "download": "Plugin download rawh",
+    "close": "Khar rawh"
+  },
+  "mn": {
+    "automatic": "Автоматаар шинэчлэх",
+    "download": "Plugin татаж авах",
+    "close": "Хаах"
+  },
+  "nhe": {
+    "automatic": "Yancuilia iselti",
+    "download": "Xikixti nopa plugin",
+    "close": "Xijtsakuili"
+  },
+  "nr": {
+    "automatic": "Buyekeza ngokuzenzakalelayo",
+    "download": "Landa iplagi",
+    "close": "Vala"
+  },
+  "ne": {
+    "automatic": "स्वतः अपडेट गर्नुहोस्",
+    "download": "प्लगइन डाउनलोड गर्नुहोस्",
+    "close": "बन्द गर्नुहोस्"
+  },
+  "no": {
+    "automatic": "Oppdater automatisk",
+    "download": "Last ned plugin",
+    "close": "Lukk"
+  },
+  "oc": {
+    "automatic": "Actualizar automaticament",
+    "download": "Telecargar lo plugin",
+    "close": "Barrar"
+  },
+  "om": {
+    "automatic": "Ofumaan haaromsi",
+    "download": "Plugin buufachuu",
+    "close": "Cufi"
+  },
+  "os": {
+    "automatic": "Автоматон ног кæнын",
+    "download": "Скачать плагин",
+    "close": "Сæхгæнын"
+  },
+  "pag": {
+    "automatic": "Awtomatikon i-update",
+    "download": "I-download so plugin",
+    "close": "Isara"
+  },
+  "pap": {
+    "automatic": "Aktualisá outomátikamente",
+    "download": "Download plugin",
+    "close": "Sera"
+  },
+  "ps": {
+    "automatic": "په اتوماتيک ډول اوسمهالول",
+    "download": "پلگ ان ډاونلوډ کړئ",
+    "close": "تړل"
+  },
+  "fa": {
+    "automatic": "به‌روزرسانی خودکار",
+    "download": "دانلود افزونه",
+    "close": "ببندید"
+  },
+  "pl": {
+    "automatic": "Aktualizuj automatycznie",
+    "download": "Pobierz wtyczkę",
+    "close": "Zamknij"
+  },
+  "pa": {
+    "automatic": "ਆਪਣੇ ਆਪ ਅੱਪਡੇਟ ਕਰੋ",
+    "download": "ਪਲੱਗਇਨ ਡਾਊਨਲੋਡ ਕਰੋ",
+    "close": "ਬੰਦ ਕਰੋ"
+  },
+  "rom": {
+    "automatic": "Automatikane neviar",
+    "download": "Te lel pes o plugin",
+    "close": "Phande"
+  },
+  "ro": {
+    "automatic": "Actualizează automat",
+    "download": "Descărcați pluginul",
+    "close": "Închideți"
+  },
+  "se": {
+    "automatic": "Ođasmahte automáhtalaččat",
+    "download": "Viežže plugina",
+    "close": "Gidde"
+  },
+  "sm": {
+    "automatic": "Faafou otometi",
+    "download": "La'u mai le plugin",
+    "close": "Tapuni"
+  },
+  "sa": {
+    "automatic": "स्वयमेव अद्यतनीकरोतु",
+    "download": "प्लगिन् डाउनलोड् कुर्वन्तु",
+    "close": "निमील्यताम्"
+  },
+  "gd": {
+    "automatic": "Ùraich gu fèin-obrachail",
+    "download": "Luchdaich sìos plugan",
+    "close": "Dùin"
+  },
+  "nso": {
+    "automatic": "Mpshafatša ka go itiriša",
+    "download": "Download plugin",
+    "close": "Tswala"
+  },
+  "st": {
+    "automatic": "Ntlafatsa ka bo eona",
+    "download": "Khoasolla plugin",
+    "close": "Koala"
+  },
+  "sd": {
+    "automatic": "پاڻمرادو اپڊيٽ ڪريو",
+    "download": "ڊائون لوڊ پلگ ان",
+    "close": "بند ڪريو"
+  },
+  "si": {
+    "automatic": "ස්වයංක්‍රීයව යාවත්කාලීන කරන්න",
+    "download": "ප්ලගිනය බාගන්න",
+    "close": "වසන්න"
+  },
+  "sk": {
+    "automatic": "Aktualizovať automaticky",
+    "download": "Stiahnite si plugin",
+    "close": "Zatvorte"
+  },
+  "sl": {
+    "automatic": "Posodobi samodejno",
+    "download": "Prenesite vtičnik",
+    "close": "Zapri"
+  },
+  "so": {
+    "automatic": "Si toos ah u cusboonaysii",
+    "download": "Soo deji plugin",
+    "close": "Xir"
+  },
+  "su": {
+    "automatic": "Apdét sacara otomatis",
+    "download": "Unduh plugin",
+    "close": "Tutup"
+  },
+  "sw": {
+    "automatic": "Sasisha kiotomatiki",
+    "download": "Pakua programu-jalizi",
+    "close": "Funga"
+  },
+  "sv": {
+    "automatic": "Uppdatera automatiskt",
+    "download": "Ladda ner plugin",
+    "close": "Stäng"
+  },
+  "tg": {
+    "automatic": "Ба таври худкор навсозӣ кунед",
+    "download": "Плагинро зеркашӣ кунед",
+    "close": "Пӯшед"
+  },
+  "ta": {
+    "automatic": "தானாகப் புதுப்பிக்கவும்",
+    "download": "சொருகி பதிவிறக்கவும்",
+    "close": "மூடு"
+  },
+  "te": {
+    "automatic": "స్వయంచాలకంగా నవీకరించండి",
+    "download": "డౌన్‌లోడ్ ప్లగిన్",
+    "close": "మూసివేయి"
+  },
+  "tet": {
+    "automatic": "Atualiza automaticamente",
+    "download": "Download plugin",
+    "close": "Taka"
+  },
+  "th": {
+    "automatic": "อัปเดตอัตโนมัติ",
+    "download": "ดาวน์โหลดปลั๊กอิน",
+    "close": "ปิด"
+  },
+  "bo": {
+    "automatic": "རང་འགུལ་གྱིས་གསར་བསྒྱུར།",
+    "download": "ཕབ་ལེན་བྱེད་ས།",
+    "close": "ཁ་རྒྱག་པ།"
+  },
+  "ti": {
+    "automatic": "ብኣውቶማቲክ ኣሐድስ",
+    "download": "ፕላግ-ኢን ኣውርድ",
+    "close": "ምዕጻው"
+  },
+  "tpi": {
+    "automatic": "Apdet em yet",
+    "download": "Daunlodim plugin",
+    "close": "Pasim"
+  },
+  "to": {
+    "automatic": "Fakafoʻou pē ia",
+    "download": "Download 'a e plugin",
+    "close": "Tāpuni"
+  },
+  "lua": {
+    "automatic": "Longolola bua bupya mu njila wa bungikadi",
+    "download": "Teleja tshiamu tshia mudimu",
+    "close": "Kukanga"
+  },
+  "ts": {
+    "automatic": "Pfuxeta hi yoxe",
+    "download": "Download plugin",
+    "close": "Pfala"
+  },
+  "tr": {
+    "automatic": "Otomatik olarak güncelle",
+    "download": "Eklentiyi indir",
+    "close": "Kapat"
+  },
+  "tyv": {
+    "automatic": "Автоматтыг чаартыр",
+    "download": "Плагинни үндүрүп алыңар",
+    "close": "Хаап"
+  },
+  "ak": {
+    "automatic": "Ma ɛnyɛ foforo ne ho",
+    "download": "Twe plugin no",
+    "close": "To mu"
+  },
+  "udm": {
+    "automatic": "Автомат сямен выльдатыны",
+    "download": "Скачать плагин",
+    "close": "Пырон"
+  },
+  "uk": {
+    "automatic": "Оновлювати автоматично",
+    "download": "Завантажити плагін",
+    "close": "Закрити"
+  },
+  "uz": {
+    "automatic": "Avtomatik yangilash",
+    "download": "Plaginni yuklab oling",
+    "close": "Yopish"
+  },
+  "vec": {
+    "automatic": "Ajorna in automàtego",
+    "download": "Scarica el plugin",
+    "close": "Chiudi"
+  },
+  "vi": {
+    "automatic": "Tự động cập nhật",
+    "download": "Tải xuống plugin",
+    "close": "Đóng"
+  },
+  "cy": {
+    "automatic": "Diweddaru’n awtomatig",
+    "download": "Lawrlwytho ategyn",
+    "close": "Cau"
+  },
+  "xh": {
+    "automatic": "Hlaziya ngokuzenzekelayo",
+    "download": "Khuphela i-plugin",
+    "close": "Vala"
+  },
+  "sah": {
+    "automatic": "Автоматынан саҥардан биэр",
+    "download": "Плагины хачайдыыр",
+    "close": "Саб"
+  },
+  "yo": {
+    "automatic": "Ṣe ìmúdójúìwọ̀n fúnra rẹ̀",
+    "download": "Ṣe igbasilẹ ohun itanna",
+    "close": "Sunmọ"
+  },
+  "yua": {
+    "automatic": "Túumbenkúunsik u yóok’ol u tuukule’",
+    "download": "Descargar le plugin",
+    "close": "Muts'ik"
+  },
+  "zu": {
+    "automatic": "Buyekeza ngokuzenzakalelayo",
+    "download": "Landa i-plugin",
+    "close": "Vala"
+  },
+  "brx": {
+    "automatic": "गावनो गाव अपडेट खालाम",
+    "download": "प्लगिन डाउनलड खालाम",
+    "close": "बन्द खालाम"
+  },
+  "dsb": {
+    "automatic": "Awtomatiski aktualizěrowaś",
+    "download": "Tykac ześěgnuś",
+    "close": "Zacyń"
+  },
+  "hne": {
+    "automatic": "अपने आप अपडेट करव",
+    "download": "प्लगइन डाउनलोड करव",
+    "close": "Bandh karo"
+  },
+  "hsb": {
+    "automatic": "Awtomatisce aktualizować",
+    "download": "Download plugin",
+    "close": "Zawrěć"
+  },
+  "ikt": {
+    "automatic": "Nutaanguqtiqtuq imminik",
+    "download": "Download plugin",
+    "close": "Umiklugu"
+  },
+  "mww": {
+    "automatic": "Hloov kho nws tus kheej",
+    "download": "Download tau plugin",
+    "close": "Kaw"
+  },
+  "otq": {
+    "automatic": "Ra 'ra'yo njabʉ",
+    "download": "Descargar plugin",
+    "close": "njot'i"
+  },
+  "tlh-Latn": {
+    "automatic": "chu'choHmoH'egh",
+    "download": "download plugin",
+    "close": "SoQmoH"
+  },
+  "arz": {
+    "automatic": "حدّث تلقائيًا",
+    "download": "تحميل البرنامج المساعد",
+    "close": "اقفل"
+  },
+  "nn": {
+    "automatic": "Oppdater automatisk",
+    "download": "Last ned plugin",
+    "close": "Lukk"
+  },
+  "sc": {
+    "automatic": "Atualiza in manera automàtica",
+    "download": "Tiàrrica sa plugina",
+    "close": "Serra"
+  },
+  "sr-Latn": {
+    "automatic": "Automatski ažuriraj",
+    "download": "Preuzmi dodatak",
+    "close": "Zatvori"
+  },
+  "ydd": {
+    "automatic": "אויטאָמאַטיש דערהייַנטיקן",
+    "download": "אראפקאפיע פּלוגין",
+    "close": "קלאָז"
+  }
+}

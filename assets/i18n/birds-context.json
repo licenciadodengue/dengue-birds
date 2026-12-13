@@ -1,0 +1,1336 @@
+{
+  "sourceLanguage": "en",
+  "sourcePhrases": {
+    "attack": "Sound rise time",
+    "release": "Sound fade-out time",
+    "gain": "Sound level",
+    "feedback": "Echo repeats",
+    "glide": "Glide between notes",
+    "sectionEnvelope": "Sound level over time",
+    "tone": "Tone colour of the sound"
+  },
+  "provider": "Google Translate",
+  "method": "One development-time translation request per listed route using only the seven generic audio phrases. Each source segment returned by the service was checked against the original before accepting its translation. The compiled instrument uses the static dictionary. The results are machine translations without native-speaker review.",
+  "targetLanguageByRoute": {
+    "aa": "aa",
+    "ach": "ach",
+    "af": "af",
+    "ak": "ak",
+    "alz": "alz",
+    "am": "am",
+    "az": "az",
+    "bci": "bci",
+    "be": "be",
+    "bew": "bew",
+    "bg": "bg",
+    "bik": "bik",
+    "bm": "bm",
+    "bn": "bn",
+    "bo": "bo",
+    "br": "br",
+    "bs": "bs",
+    "bts": "bts",
+    "bua": "bua",
+    "ceb": "ceb",
+    "ch": "ch",
+    "chm": "chm",
+    "ckb": "ckb",
+    "cnh": "cnh",
+    "co": "co",
+    "cv": "cv",
+    "cy": "cy",
+    "dov": "dov",
+    "dyu": "dyu",
+    "ee": "ee",
+    "et": "et",
+    "eu": "eu",
+    "fa": "fa",
+    "fil": "tl",
+    "fon": "fon",
+    "fy": "fy",
+    "ga": "ga",
+    "gd": "gd",
+    "gl": "gl",
+    "gn": "gn",
+    "gom": "gom",
+    "gu": "gu",
+    "ha": "ha",
+    "haw": "haw",
+    "hi": "hi",
+    "hil": "hil",
+    "hmn": "hmn",
+    "hr": "hr",
+    "ht": "ht",
+    "hy": "hy",
+    "ilo": "ilo",
+    "is": "is",
+    "jv": "jw",
+    "ka": "ka",
+    "kk": "kk",
+    "km": "km",
+    "kn": "kn",
+    "kri": "kri",
+    "ku": "ku",
+    "lb": "lb",
+    "lg": "lg",
+    "li": "li",
+    "ln": "ln",
+    "lo": "lo",
+    "lt": "lt",
+    "ltg": "ltg",
+    "lua": "lua",
+    "lus": "lus",
+    "lv": "lv",
+    "mad": "mad",
+    "mak": "mak",
+    "mam": "mam",
+    "mfe": "mfe",
+    "mg": "mg",
+    "mh": "mh",
+    "mi": "mi",
+    "mk": "mk",
+    "ml": "ml",
+    "mn": "mn",
+    "mr": "mr",
+    "ms-Arab": "ms-Arab",
+    "ms": "ms",
+    "ne": "ne",
+    "nhe": "nhe",
+    "nr": "nr",
+    "nso": "nso",
+    "ny": "ny",
+    "oc": "oc",
+    "om": "om",
+    "os": "os",
+    "pa": "pa",
+    "pag": "pag",
+    "pam": "pam",
+    "pap": "pap",
+    "ps": "ps",
+    "quz": "qu",
+    "rom": "rom",
+    "sa": "sa",
+    "sah": "sah",
+    "sd": "sd",
+    "se": "se",
+    "si": "si",
+    "sk": "sk",
+    "sl": "sl",
+    "sm": "sm",
+    "so": "so",
+    "sq": "sq",
+    "st": "st",
+    "su": "su",
+    "sw": "sw",
+    "ta": "ta",
+    "te": "te",
+    "tet": "tet",
+    "tg": "tg",
+    "th": "th",
+    "ti": "ti",
+    "to": "to",
+    "tpi": "tpi",
+    "ts": "ts",
+    "tyv": "tyv",
+    "udm": "udm",
+    "uz": "uz",
+    "vec": "vec",
+    "xh": "xh",
+    "ydd": "yi",
+    "yo": "yo",
+    "yua": "yua",
+    "zu": "zu",
+    "brx": "brx",
+    "dsb": "dsb",
+    "hne": "hne",
+    "hsb": "hsb",
+    "ikt": "ikt",
+    "mww": "mww",
+    "otq": "otq",
+    "sc": "sc",
+    "tlh-Latn": "tlh-Latn"
+  },
+  "translations": {
+    "aa": {
+      "attack": "Xongolo ugtumah uddur",
+      "release": "Xongolo raddah uddur",
+      "gain": "Xongoloh caddo",
+      "feedback": "Echo qagsa",
+      "glide": "kassiisentitte fanat somboloolocita",
+      "sectionEnvelope": "Xongoloh caddo waktit"
+    },
+    "ach": {
+      "attack": "Cawa me dongo dwan",
+      "release": "Cawa me rweny pa dwan",
+      "gain": "rwom me dwan",
+      "feedback": "Echo dwoko cen",
+      "glide": "Wot i kin coc",
+      "sectionEnvelope": "rwom me dwan i kare ma okato"
+    },
+    "af": {
+      "attack": "Klank opkoms tyd",
+      "release": "Tyd om klank te vervaag",
+      "gain": "Klankvlak",
+      "feedback": "Echo herhaal",
+      "glide": "Gly tussen note",
+      "sectionEnvelope": "Klankvlak met verloop van tyd"
+    },
+    "ak": {
+      "attack": "Nnyigyei sɔre bere",
+      "release": "Nnyigyei fade-out bere",
+      "gain": "Nnyigyei dodow",
+      "feedback": "Echo san ka bio",
+      "glide": "Glide wɔ nsɛm a wɔakyerɛw no ntam",
+      "sectionEnvelope": "Nnyigyei dodow bere kɔ so"
+    },
+    "alz": {
+      "attack": "Sawa mi dwand wok",
+      "release": "Saa mi rwinyo dwand",
+      "gain": "Dwol",
+      "feedback": "Echo dwoko",
+      "glide": "Woth ikind lembe",
+      "sectionEnvelope": "Dwol maber ikare"
+    },
+    "am": {
+      "attack": "የድምፅ መነሳት ጊዜ",
+      "release": "የድምፅ መጥፋት ጊዜ",
+      "gain": "የድምፅ ደረጃ",
+      "feedback": "ኢኮ ይደግማል",
+      "glide": "በማስታወሻዎች መካከል ይንሸራተቱ",
+      "sectionEnvelope": "በጊዜ ሂደት የድምፅ ደረጃ"
+    },
+    "az": {
+      "attack": "Səsin yüksəlmə vaxtı",
+      "release": "Səsin sönmə vaxtı",
+      "gain": "Səs səviyyəsi",
+      "feedback": "Echo təkrarlanır",
+      "glide": "Qeydlər arasında sürüşdürün",
+      "sectionEnvelope": "Zamanla səs səviyyəsi"
+    },
+    "bci": {
+      "attack": "Son’n i jranlɛ blɛ’n",
+      "release": "Son’n i nunnunlɛ blɛ’n",
+      "gain": "Nivo son",
+      "feedback": "Echo kan ndɛ ekun",
+      "glide": "Glide notes be afiɛn",
+      "sectionEnvelope": "Nivo son i blɛ su"
+    },
+    "be": {
+      "attack": "Час нарастання гуку",
+      "release": "Час згасання гуку",
+      "gain": "Узровень гуку",
+      "feedback": "Рэха паўтарае",
+      "glide": "Слізганне паміж нотамі",
+      "sectionEnvelope": "Узровень гуку з цягам часу"
+    },
+    "bew": {
+      "attack": "Waktu naik suara",
+      "release": "Waktu suara memudar",
+      "gain": "Tingkat suara",
+      "feedback": "Gema ngulang",
+      "glide": "Meluncur di antara not",
+      "sectionEnvelope": "Tingkat suara dari waktu ke waktu"
+    },
+    "bg": {
+      "attack": "Време за нарастване на звука",
+      "release": "Време за изчезване на звука",
+      "gain": "Ниво на звука",
+      "feedback": "Ехото повтаря",
+      "glide": "Плъзгане между нотите",
+      "sectionEnvelope": "Ниво на звука във времето"
+    },
+    "bik": {
+      "attack": "Oras nin paglangkaw kan tanog",
+      "release": "Oras nin pagkupas kan tanog",
+      "gain": "Lebel nin tanog",
+      "feedback": "Nag-uutro an echo",
+      "glide": "Mag-glide sa pag-ultanan kan mga nota",
+      "sectionEnvelope": "An lebel kan tanog sa lawig nin panahon"
+    },
+    "bm": {
+      "attack": "Mankan wuli waati",
+      "release": "Mankan ka fade-out waati",
+      "gain": "Mankan hakɛ",
+      "feedback": "Echo bɛ segin a kan",
+      "glide": "Glide kɛ sɛbɛnniw ni ɲɔgɔn cɛ",
+      "sectionEnvelope": "Mankan hakɛ bɛ waati kɔnɔ",
+      "tone": "Mankan ka ton kulɛri"
+    },
+    "bn": {
+      "attack": "শব্দ বৃদ্ধির সময়",
+      "release": "শব্দ বিবর্ণ আউট সময়",
+      "gain": "শব্দ স্তর",
+      "feedback": "প্রতিধ্বনি পুনরাবৃত্তি",
+      "glide": "নোটের মধ্যে গ্লাইড করুন",
+      "sectionEnvelope": "সময়ের সাথে সাথে শব্দের স্তর"
+    },
+    "bo": {
+      "attack": "སྒྲ་འཕར་དུས་ཚོད།",
+      "release": "སྒྲ་ཡལ་བའི་དུས་ཚོད།",
+      "gain": "སྒྲའི་ཚད་གཞི།",
+      "feedback": "བྲག་ཅ་བསྐྱར་ཟློས།",
+      "glide": "དྲན་ཐོའི་བར་ལ་ཤུད་ཤུགས།",
+      "sectionEnvelope": "དུས་ཚོད་དང་བསྟུན་ནས་སྒྲའི་ཚད་གཞི།"
+    },
+    "br": {
+      "attack": "Amzer sevel ar son",
+      "release": "Amzer diverkañ ar son",
+      "gain": "Live ar son",
+      "feedback": "Adlavaret e vez an echo",
+      "glide": "Riklañ etre an notennoù",
+      "sectionEnvelope": "Live ar son a-hed an amzer"
+    },
+    "bs": {
+      "attack": "Vrijeme porasta zvuka",
+      "release": "Vrijeme ukidanja zvuka",
+      "gain": "Nivo zvuka",
+      "feedback": "Eho se ponavlja",
+      "glide": "Klizite između nota",
+      "sectionEnvelope": "Nivo zvuka tokom vremena"
+    },
+    "bts": {
+      "attack": "Panorang naik ni sora",
+      "release": "Panorang parroh ni sora",
+      "gain": "Tingkat sora",
+      "feedback": "Gema mangulaki",
+      "glide": "Meluncur antara catatan",
+      "sectionEnvelope": "Tingkat sora humbani panorang hu panorang"
+    },
+    "bua": {
+      "attack": "Абяанай гараха саг",
+      "release": "Абяанай һүнэхэ саг",
+      "gain": "Абяанай хэмжээн",
+      "feedback": "Эхо дабтана",
+      "glide": "Тэмдэглэлнүүдэй хоорондо гулдирха",
+      "sectionEnvelope": "Сагай үнгэрхэдэ абяанай хэмжээн"
+    },
+    "ceb": {
+      "attack": "Panahon sa pagtaas sa tingog",
+      "release": "Oras nga mawala ang tingog",
+      "gain": "Ang lebel sa tingog",
+      "feedback": "Gisubli ang echo",
+      "glide": "Paglupad sa taliwala sa mga nota",
+      "sectionEnvelope": "Ang lebel sa tingog sa paglabay sa panahon"
+    },
+    "ch": {
+      "attack": "I tiempon lina'la' i bos",
+      "release": "I tiempon lina'la' i bos",
+      "gain": "I nivel i bos",
+      "feedback": "Ha ripiti i echo",
+      "glide": "Fanhånao gi entre i nota siha",
+      "sectionEnvelope": "I nivel i bos gi i tiempo"
+    },
+    "chm": {
+      "attack": "Йӱк лекме жап",
+      "release": "Йӱк пытыме жап",
+      "gain": "Йӱк кӱкшыт",
+      "feedback": "Эхо угыч ойла",
+      "glide": "Нота коклаште лывырге",
+      "sectionEnvelope": "Жап эртыме семын йӱк кӱкшыт"
+    },
+    "ckb": {
+      "attack": "کاتی بەرزبوونەوەی دەنگ",
+      "release": "کاتی کاڵبوونەوەی دەنگ",
+      "gain": "ئاستی دەنگ",
+      "feedback": "ئیکۆ دووبارە دەبێتەوە",
+      "glide": "لە نێوان نۆتەکاندا خلیسکێنە",
+      "sectionEnvelope": "ئاستی دەنگ بە تێپەڕبوونی کات"
+    },
+    "cnh": {
+      "attack": "Aw a chuah caan",
+      "release": "Aw a tlau caan",
+      "gain": "Aw tlukruannak",
+      "feedback": "Echo nih a chim tthan",
+      "glide": "Cafang karlak ah tlik",
+      "sectionEnvelope": "Caan karlak ah aw tlukruannak"
+    },
+    "co": {
+      "attack": "U tempu di risurrezzione di u sonu",
+      "release": "Tempu di dissolvenza di u sonu",
+      "gain": "Livellu di sonu",
+      "feedback": "Echo ripete",
+      "glide": "Scivola trà e note",
+      "sectionEnvelope": "Livellu di sonu cù u tempu"
+    },
+    "cv": {
+      "attack": "Сасӑ хӑпарнӑ вӑхӑт",
+      "release": "Сасӑ ҫухалнӑ вӑхӑт",
+      "gain": "Сасӑ шайӗ",
+      "feedback": "Эхо тепӗр хут калать",
+      "glide": "Нотӑсем хушшинче шуса ҫӳре",
+      "sectionEnvelope": "Вӑхӑт хушшинче сасӑ шайӗ"
+    },
+    "cy": {
+      "attack": "Amser codi sain",
+      "release": "Amser pylu sain",
+      "gain": "Lefel sain",
+      "feedback": "Mae adlais yn ailadrodd",
+      "glide": "Gleidio rhwng nodiadau",
+      "sectionEnvelope": "Lefel sain dros amser",
+      "tone": "Lliw tôn y sain"
+    },
+    "dov": {
+      "attack": "Chiindi chakuzwa kwajwi",
+      "release": "Chiindi chakuzima kwajwi",
+      "gain": "Mweelwe wajwi",
+      "feedback": "Echo ulainduluka",
+      "glide": "Koseluka aakati kama noti",
+      "sectionEnvelope": "Mweelwe wamajwi mukuya kwachiindi"
+    },
+    "dyu": {
+      "attack": "Mankan yɛlɛ wagati",
+      "release": "Mankan tununa wagati",
+      "gain": "Mankan hakɛ",
+      "feedback": "Eko be segi a kan",
+      "glide": "Aw ye yɛlɛma sɛbɛninw cɛma",
+      "sectionEnvelope": "Mankan hakɛ wagati kɔnɔ",
+      "tone": "Mankan kulɛri"
+    },
+    "ee": {
+      "attack": "Gbeɖiɖi ƒe dziyiɣi",
+      "release": "Gbeɖiɖi ƒe fade-out ɣeyiɣi",
+      "gain": "Gbeɖiɖi ƒe sesẽme",
+      "feedback": "Echo gbugbɔ gblɔnɛ",
+      "glide": "Glide le nuŋlɔɖiwo dome",
+      "sectionEnvelope": "Gbeɖiɖi ƒe sesẽme le ɣeyiɣi aɖe megbe"
+    },
+    "et": {
+      "attack": "Heli tõusu aeg",
+      "release": "Heli vaibumise aeg",
+      "gain": "Helitase",
+      "feedback": "Kaja kordub",
+      "glide": "Libistage nootide vahel",
+      "sectionEnvelope": "Heli tase aja jooksul"
+    },
+    "eu": {
+      "attack": "Soinuaren igoera denbora",
+      "release": "Soinua desagertzeko denbora",
+      "gain": "Soinu maila",
+      "feedback": "Echo errepikatzen da",
+      "glide": "Lerratu noten artean",
+      "sectionEnvelope": "Soinu maila denboran zehar"
+    },
+    "fa": {
+      "attack": "زمان افزایش صدا",
+      "release": "زمان محو شدن صدا",
+      "gain": "سطح صدا",
+      "feedback": "اکو تکرار می شود",
+      "glide": "بین یادداشت ها سر خوردن",
+      "sectionEnvelope": "سطح صدا در طول زمان"
+    },
+    "fil": {
+      "attack": "Oras ng pagtaas ng tunog",
+      "release": "Oras ng sound fade-out",
+      "gain": "Antas ng tunog",
+      "feedback": "Uulit ng echo",
+      "glide": "Lumipad sa pagitan ng mga tala",
+      "sectionEnvelope": "Antas ng tunog sa paglipas ng panahon"
+    },
+    "fon": {
+      "attack": "Hwenu e gbè ɔ nɔ fɔ́n é",
+      "release": "Hwenu e gbè ɔ na cí é",
+      "gain": "Gbeɖiɖó sín bǎ",
+      "feedback": "Echo nɔ vɔ́ ɖɔ .",
+      "glide": "Sɔ́ nǔwlanwlán lɛ tɛntin",
+      "sectionEnvelope": "Gbeɖiɖó ɔ sín jlɛ̌ ɖò hwenu e ɖò yiyi wɛ é mɛ"
+    },
+    "fy": {
+      "attack": "Sound opkomst tiid",
+      "release": "Sound fade-out tiid",
+      "gain": "Lûdnivo",
+      "feedback": "Echo werhellet",
+      "glide": "Glide tusken notysjes",
+      "sectionEnvelope": "Lûdsnivo oer tiid"
+    },
+    "ga": {
+      "attack": "Am ardú fuaime",
+      "release": "Am scoir fuaime",
+      "gain": "Leibhéal fuaime",
+      "feedback": "Déanann macalla arís",
+      "glide": "Glide idir nótaí",
+      "sectionEnvelope": "Leibhéal fuaime le himeacht ama",
+      "tone": "Dath ton an fhuaim"
+    },
+    "gd": {
+      "attack": "Àm fuaim àrdachadh",
+      "release": "Fuaim a’ dol seachad air ùine",
+      "gain": "Ìre fuaim",
+      "feedback": "Echo ag ath-aithris",
+      "glide": "Gluais eadar notaichean",
+      "sectionEnvelope": "Ìre fuaim thar ùine",
+      "tone": "Dath tòna na fuaime a"
+    },
+    "gl": {
+      "attack": "Tempo de subida do son",
+      "release": "Tempo de desaparición do son",
+      "gain": "Nivel sonoro",
+      "feedback": "O eco repite",
+      "glide": "Desliza entre notas",
+      "sectionEnvelope": "Nivel de son ao longo do tempo"
+    },
+    "gn": {
+      "attack": "Sonido ojupívo tiempo",
+      "release": "Tiempo de descoloración de sonido rehegua",
+      "gain": "Nivel de sonido rehegua",
+      "feedback": "Eco he’i jey jey",
+      "glide": "Edesliza umi nóta apytépe",
+      "sectionEnvelope": "Nivel de sonido ohasávo pe tiempo",
+      "tone": "Tono color pe tyapu rehegua"
+    },
+    "gom": {
+      "attack": "आवाज वाडपाचो वेळ",
+      "release": "आवाज फेड-आउट वेळ",
+      "gain": "आवाजाची पातळी",
+      "feedback": "प्रतिध्वनी परत परत जाता",
+      "glide": "स्वरां मदीं सरकप",
+      "sectionEnvelope": "काळाप्रमाण आवाजाची पातळी"
+    },
+    "gu": {
+      "attack": "અવાજ વધવાનો સમય",
+      "release": "અવાજ ફેડ-આઉટ સમય",
+      "gain": "ધ્વનિ સ્તર",
+      "feedback": "ઇકો પુનરાવર્તિત થાય છે",
+      "glide": "નોંધો વચ્ચે સરકવું",
+      "sectionEnvelope": "સમય જતાં અવાજનું સ્તર"
+    },
+    "ha": {
+      "attack": "Lokacin tashin sauti",
+      "release": "Sautin fade-fita",
+      "gain": "Matsayin sauti",
+      "feedback": "Echo yana maimaitawa",
+      "glide": "Tafiya tsakanin bayanin kula",
+      "sectionEnvelope": "Matsayin sauti akan lokaci"
+    },
+    "haw": {
+      "attack": "Ka manawa piʻi kani",
+      "release": "Ka manawa fade-out kani",
+      "gain": "Kūlana kani",
+      "feedback": "Echo hou",
+      "glide": "Holo i waena o nā memo",
+      "sectionEnvelope": "Ka pae kani i ka manawa"
+    },
+    "hi": {
+      "attack": "ध्वनि उदय का समय",
+      "release": "ध्वनि फीका-आउट समय",
+      "gain": "ध्वनि स्तर",
+      "feedback": "प्रतिध्वनि दोहराती है",
+      "glide": "नोट्स के बीच ग्लाइड करें",
+      "sectionEnvelope": "समय के साथ ध्वनि का स्तर"
+    },
+    "hil": {
+      "attack": "Oras sang pagtaas sang tunog",
+      "release": "Oras sang pag-untat sang tunog",
+      "gain": "Lebel sang tunog",
+      "feedback": "Ginasulit ni Echo",
+      "glide": "Mag-glide sa tunga sang mga nota",
+      "sectionEnvelope": "Ang lebel sang tunog sa pagligad sang panahon"
+    },
+    "hmn": {
+      "attack": "Lub sijhawm suab nrov",
+      "release": "Lub sijhawm suab ploj mus",
+      "gain": "Suab theem",
+      "feedback": "Echo rov ua dua",
+      "glide": "Glide ntawm sau ntawv",
+      "sectionEnvelope": "Suab qib dhau sijhawm"
+    },
+    "hr": {
+      "attack": "Vrijeme porasta zvuka",
+      "release": "Vrijeme nestajanja zvuka",
+      "gain": "Razina zvuka",
+      "feedback": "Echo ponavlja",
+      "glide": "Klizite između nota",
+      "sectionEnvelope": "Razina zvuka tijekom vremena"
+    },
+    "ht": {
+      "attack": "Tan leve son",
+      "release": "Tan fennen son",
+      "gain": "Nivo son",
+      "feedback": "Eko repete",
+      "glide": "Glise ant nòt yo",
+      "sectionEnvelope": "Nivo son sou tan"
+    },
+    "hy": {
+      "attack": "Ձայնի բարձրացման ժամանակը",
+      "release": "Ձայնի մարման ժամանակը",
+      "gain": "Ձայնի մակարդակը",
+      "feedback": "Էկոն կրկնում է",
+      "glide": "Սահեք նշումների միջև",
+      "sectionEnvelope": "Ձայնի մակարդակը ժամանակի ընթացքում"
+    },
+    "ilo": {
+      "attack": "Oras ti panagpangato ti uni",
+      "release": "Oras ti panagkupas ti uni",
+      "gain": "Lebel ti uni",
+      "feedback": "Maulit-ulit ti echo",
+      "glide": "Ag-glide iti nagbaetan dagiti nota",
+      "sectionEnvelope": "Lebel ti uni bayat ti panaglabas ti panawen"
+    },
+    "is": {
+      "attack": "Hljóðhækkunartími",
+      "release": "Hljóðdeyfingartími",
+      "gain": "Hljóðstig",
+      "feedback": "Echo endurtekur sig",
+      "glide": "Renndu á milli nóta",
+      "sectionEnvelope": "Hljóðstig með tímanum"
+    },
+    "jv": {
+      "attack": "Wektu munggah swara",
+      "release": "Wektu fade-out swara",
+      "gain": "Tingkat swara",
+      "feedback": "Echo mbaleni",
+      "glide": "Glide antarane cathetan",
+      "sectionEnvelope": "Tingkat swara liwat wektu"
+    },
+    "ka": {
+      "attack": "ხმის ამაღლების დრო",
+      "release": "ხმის გაქრობის დრო",
+      "gain": "ხმის დონე",
+      "feedback": "ექო მეორდება",
+      "glide": "სრიალეთ ნოტებს შორის",
+      "sectionEnvelope": "ხმის დონე დროთა განმავლობაში"
+    },
+    "kk": {
+      "attack": "Дыбыстың көтерілу уақыты",
+      "release": "Дыбыстың өшетін уақыты",
+      "gain": "Дыбыс деңгейі",
+      "feedback": "Эхо қайталанады",
+      "glide": "Жазбалар арасында сырғыту",
+      "sectionEnvelope": "Уақыт бойынша дыбыс деңгейі"
+    },
+    "km": {
+      "attack": "ពេលវេលាកើនឡើងសំឡេង",
+      "release": "ពេលវេលានៃការបន្លឺសំឡេង",
+      "gain": "កម្រិតសំឡេង",
+      "feedback": "អេកូធ្វើម្តងទៀត",
+      "glide": "រំកិលរវាងចំណាំ",
+      "sectionEnvelope": "កម្រិតសំឡេងតាមពេលវេលា"
+    },
+    "kn": {
+      "attack": "ಧ್ವನಿ ಏರಿಕೆ ಸಮಯ",
+      "release": "ಧ್ವನಿ ಮಸುಕಾಗುವ ಸಮಯ",
+      "gain": "ಧ್ವನಿ ಮಟ್ಟ",
+      "feedback": "ಪ್ರತಿಧ್ವನಿ ಪುನರಾವರ್ತನೆಯಾಗುತ್ತದೆ",
+      "glide": "ಟಿಪ್ಪಣಿಗಳ ನಡುವೆ ಗ್ಲೈಡ್ ಮಾಡಿ",
+      "sectionEnvelope": "ಕಾಲಾನಂತರದಲ್ಲಿ ಧ್ವನಿ ಮಟ್ಟ"
+    },
+    "kri": {
+      "attack": "Saund rise tɛm",
+      "release": "Saund fade-out tɛm",
+      "gain": "Saund level",
+      "feedback": "Iko de ripit",
+      "glide": "Glayd bitwin not dɛn",
+      "sectionEnvelope": "Saund level ova taim"
+    },
+    "ku": {
+      "attack": "Dema bilindbûna deng",
+      "release": "Wextê qutbûna deng",
+      "gain": "asta deng",
+      "feedback": "Echo dubare dike",
+      "glide": "Di navbera notan de bizivirin",
+      "sectionEnvelope": "Asta deng bi demê re"
+    },
+    "lb": {
+      "attack": "Sound Opstig Zäit",
+      "release": "Sound Fade-out Zäit",
+      "gain": "Sound Niveau",
+      "feedback": "Echo widderhuelen",
+      "glide": "Gläich tëscht Noten",
+      "sectionEnvelope": "Sound Niveau iwwer Zäit"
+    },
+    "lg": {
+      "attack": "Obudde bw’okusituka kw’amaloboozi",
+      "release": "Obudde bw’amaloboozi okuggwaawo",
+      "gain": "Omutindo gw’amaloboozi",
+      "feedback": "Echo eddiŋŋana",
+      "glide": "Glide wakati w’obuwandiike",
+      "sectionEnvelope": "Omutindo gw’amaloboozi mu bbanga",
+      "tone": "Langi ya tone y’eddoboozi"
+    },
+    "li": {
+      "attack": "Geluidsopkomstied",
+      "release": "Geluidsvervaagtied",
+      "gain": "Geluidsniveau",
+      "feedback": "Echo herhaolt",
+      "glide": "Glide tusse de note",
+      "sectionEnvelope": "Geluidsniveau in de loup vaan de tied"
+    },
+    "ln": {
+      "attack": "Tango ya komata ya mongongo",
+      "release": "Ntango ya kosila ya mongongo",
+      "gain": "Niveau ya son",
+      "feedback": "Echo ezongeli",
+      "glide": "Glide kati na banɔti",
+      "sectionEnvelope": "Niveau ya son na tango"
+    },
+    "lo": {
+      "attack": "ເວລາດັງຂຶ້ນ",
+      "release": "ເວລາທີ່ສຽງຫາຍໄປ",
+      "gain": "ລະດັບສຽງ",
+      "feedback": "ສຽງສະທ້ອນຊ້ຳ",
+      "glide": "ເລື່ອນລະຫວ່າງບັນທຶກ",
+      "sectionEnvelope": "ລະດັບສຽງໃນໄລຍະເວລາ"
+    },
+    "lt": {
+      "attack": "Garso kilimo laikas",
+      "release": "Garso išnykimo laikas",
+      "gain": "Garso lygis",
+      "feedback": "Aidas kartojasi",
+      "glide": "Slysti tarp natų",
+      "sectionEnvelope": "Garso lygis laikui bėgant"
+    },
+    "ltg": {
+      "attack": "Skaņu ceļšonuos laiks",
+      "release": "Skaņu izgaismuošonys laiks",
+      "gain": "Skanis leimiņs",
+      "feedback": "Atbolss atkuortoj",
+      "glide": "Slīdēt storp pīzeimem",
+      "sectionEnvelope": "Skanis leimiņs laika gaitā"
+    },
+    "lua": {
+      "attack": "Dîba dia dibandila dia mutoyi",
+      "release": "Tshikondo tshia dijika dia dîyi",
+      "gain": "Mutoyi",
+      "feedback": "Echo udi upingaja",
+      "glide": "Kuenda pankatshi pa note",
+      "sectionEnvelope": "Mutoyi mu bule bua matuku"
+    },
+    "lus": {
+      "attack": "Sound rise hun chhung",
+      "release": "Sound fade-out hun a ni",
+      "gain": "Sound level a ni",
+      "feedback": "Echo chuan a ti leh ta",
+      "glide": "Note inkar ah glide rawh",
+      "sectionEnvelope": "Hun kal zelah sound level"
+    },
+    "lv": {
+      "attack": "Skaņas pieauguma laiks",
+      "release": "Skaņas izzušanas laiks",
+      "gain": "Skaņas līmenis",
+      "feedback": "Echo atkārtojas",
+      "glide": "Slīdiet starp notīm",
+      "sectionEnvelope": "Skaņas līmenis laika gaitā"
+    },
+    "mad": {
+      "attack": "Bâkto naè'na sowara",
+      "release": "Bâkto èlang sowara",
+      "gain": "Tingkat sowara",
+      "feedback": "Gema èulang",
+      "glide": "Gèlèr è antarana not",
+      "sectionEnvelope": "Tingkat sowara dâri bâkto ka bâkto"
+    },
+    "mak": {
+      "attack": "Wattu nai'na sa'ra",
+      "release": "Wattu sa'ra lanynya",
+      "gain": "tingka suara",
+      "feedback": "Gema ulangi",
+      "glide": "A'letteki ri alla catatang",
+      "sectionEnvelope": "tingka suara battu ri wattu mange ri wattu"
+    },
+    "mam": {
+      "attack": "amb´il te tq´ajq´ajel twi´",
+      "release": "amb´il te t-xilen tq´ajq´ajel",
+      "gain": "Nivel de sonido",
+      "feedback": "Echo n-chi yolin juntl majl",
+      "glide": "Q´onk t-xilen kyxol qe tqanil",
+      "sectionEnvelope": "Nivel de sonido toj amb´il"
+    },
+    "mfe": {
+      "attack": "Letan monte son",
+      "release": "Letan pou disparet son",
+      "gain": "Nivo son",
+      "feedback": "Eko repete",
+      "glide": "Glis ant bann not",
+      "sectionEnvelope": "Nivo son avek letan"
+    },
+    "mg": {
+      "attack": "Fotoana fiakarana feo",
+      "release": "Ny fotoana fade-out",
+      "gain": "Haavon'ny feo",
+      "feedback": "Miverimberina ny Echo",
+      "glide": "Midira eo anelanelan'ny naoty",
+      "sectionEnvelope": "Ny haavon'ny feo rehefa mandeha ny fotoana"
+    },
+    "mh": {
+      "attack": "Iien an walok ainikien",
+      "release": "Iien an jako ainikien",
+      "gain": "joñan ainikien",
+      "feedback": "Eko ej bar kōmmane",
+      "glide": "Etal ikōtaan noot ko",
+      "sectionEnvelope": "joñan ainikien ilo ien"
+    },
+    "mi": {
+      "attack": "Te wa tangi oro",
+      "release": "Te wa memeha oro",
+      "gain": "Te taumata oro",
+      "feedback": "Ka hoki ano a Echo",
+      "glide": "Rere i waenganui i nga tuhipoka",
+      "sectionEnvelope": "Te taumata oro i roto i te waa"
+    },
+    "mk": {
+      "attack": "Време на пораст на звукот",
+      "release": "Време на згаснување на звукот",
+      "gain": "Ниво на звук",
+      "feedback": "Ехо се повторува",
+      "glide": "Лизгајте помеѓу белешките",
+      "sectionEnvelope": "Ниво на звук со текот на времето"
+    },
+    "ml": {
+      "attack": "ശബ്ദം ഉയരുന്ന സമയം",
+      "release": "ശബ്ദം മങ്ങിപ്പോകുന്ന സമയം",
+      "gain": "ശബ്ദ നില",
+      "feedback": "എക്കോ ആവർത്തിക്കുന്നു",
+      "glide": "നോട്ടുകൾക്കിടയിൽ ഗ്ലൈഡ് ചെയ്യുക",
+      "sectionEnvelope": "കാലക്രമേണ ശബ്ദ നില"
+    },
+    "mn": {
+      "attack": "Дуу гарах хугацаа",
+      "release": "Дуу алга болох хугацаа",
+      "gain": "Дууны түвшин",
+      "feedback": "Цуурай давтагдана",
+      "glide": "Тэмдэглэлүүдийн хооронд гулс",
+      "sectionEnvelope": "Цаг хугацаа өнгөрөхөд дууны түвшин"
+    },
+    "mr": {
+      "attack": "आवाज वाढण्याची वेळ",
+      "release": "ध्वनी फेड-आउट वेळ",
+      "gain": "आवाज पातळी",
+      "feedback": "इको पुनरावृत्ती",
+      "glide": "नोट्स दरम्यान सरकवा",
+      "sectionEnvelope": "कालांतराने आवाज पातळी",
+      "tone": "आवाजाचा टोन रंग"
+    },
+    "ms-Arab": {
+      "attack": "وقتو ناءيق بوڽي",
+      "release": "ماس ڤوڤوس بوڽي",
+      "gain": "تاهڤ سوارا",
+      "feedback": "ايكو مڠولاڠي",
+      "glide": "ڬلينچير انتارا نوتا",
+      "sectionEnvelope": "تاهڤ سوارا دري ماس ك ماس",
+      "tone": "ورنا نادا بوڽي"
+    },
+    "ms": {
+      "attack": "Masa kenaikan bunyi",
+      "release": "Masa pudar bunyi",
+      "gain": "Tahap bunyi",
+      "feedback": "Gema berulang",
+      "glide": "Meluncur antara nota",
+      "sectionEnvelope": "Tahap bunyi dari semasa ke semasa",
+      "tone": "Warna ton bunyi"
+    },
+    "ne": {
+      "attack": "आवाज उठ्ने समय",
+      "release": "ध्वनि फेड-आउट समय",
+      "gain": "ध्वनि स्तर",
+      "feedback": "इको दोहोरिन्छ",
+      "glide": "नोटहरू बीच ग्लाइड गर्नुहोस्",
+      "sectionEnvelope": "समय संग ध्वनि स्तर"
+    },
+    "nhe": {
+      "attack": "Kema kisa tlajtoli",
+      "release": "tonali tlen tlatsotsonali",
+      "gain": "Nivel de sonido",
+      "feedback": "Echo sampa ki ijtoa",
+      "glide": "Ximo tlalojti tlatlajko notas",
+      "sectionEnvelope": "Tlatsotsonali ipan tonali"
+    },
+    "nr": {
+      "attack": "Isikhathi sokuphakama kwetjhada",
+      "release": "Isikhathi sokuphela komdumo",
+      "gain": "Izinga lomdumo",
+      "feedback": "I-Echo iyaphindaphinda",
+      "glide": "Dlulisa phakathi kwamanothi",
+      "sectionEnvelope": "Izinga lomdumo ngokukhamba kwesikhathi"
+    },
+    "nso": {
+      "attack": "Nako ya go hlatloga ga modumo",
+      "release": "Nako ya go fifala ga modumo",
+      "gain": "Boemo bja modumo",
+      "feedback": "Echo e a boeletša",
+      "glide": "Thelela magareng ga dinoutse",
+      "sectionEnvelope": "Boemo bja modumo ge nako e dutše e eya"
+    },
+    "ny": {
+      "attack": "Nthawi yokweza mawu",
+      "release": "Kutha kwa phokoso nthawi",
+      "gain": "Mulingo wamawu",
+      "feedback": "Echo akubwereza",
+      "glide": "Yendani pakati pa zolemba",
+      "sectionEnvelope": "Mlingo wa mawu pakapita nthawi"
+    },
+    "oc": {
+      "attack": "Temps de levada del son",
+      "release": "Temps d'esvasiment del son",
+      "gain": "Nivèl de son",
+      "feedback": "Lo resson se repetís",
+      "glide": "Planar entre las nòtas",
+      "sectionEnvelope": "Nivèl de son al cors del temps"
+    },
+    "om": {
+      "attack": "Yeroo sagalee ka'uu",
+      "release": "Yeroo sagalee fade-out",
+      "gain": "Sadarkaa sagalee",
+      "feedback": "Echo irra deddeebi'a",
+      "glide": "Yaadannoowwan gidduutti siqsuu",
+      "sectionEnvelope": "Sadarkaa sagalee yeroon darbaa deemuun",
+      "tone": "Halluu sagalee sagalee"
+    },
+    "os": {
+      "attack": "Хъæлæсы райхъал рæстæг",
+      "release": "Хъæлæсы æрбайсæфты рæстæг",
+      "gain": "Хъæлæсы æмвæзад",
+      "feedback": "Эхо фæлхатт кæны",
+      "glide": "Фиппаинæгты æхсæн æрзилын",
+      "sectionEnvelope": "Хъæлæсы æмвæзад рæстæджы цыдимæ"
+    },
+    "pa": {
+      "attack": "ਆਵਾਜ਼ ਵਧਣ ਦਾ ਸਮਾਂ",
+      "release": "ਧੁਨੀ ਫੇਡ-ਆਊਟ ਸਮਾਂ",
+      "gain": "ਆਵਾਜ਼ ਦਾ ਪੱਧਰ",
+      "feedback": "ਈਕੋ ਦੁਹਰਾਉਂਦਾ ਹੈ",
+      "glide": "ਨੋਟਸ ਦੇ ਵਿਚਕਾਰ ਗਲਾਈਡ ਕਰੋ",
+      "sectionEnvelope": "ਸਮੇਂ ਦੇ ਨਾਲ ਆਵਾਜ਼ ਦਾ ਪੱਧਰ"
+    },
+    "pag": {
+      "attack": "Panaon na itagey na tanol",
+      "release": "Panaon na pakaandi na tanol",
+      "gain": "Lebel na tanol",
+      "feedback": "Uulit-uliten so echo",
+      "glide": "Man-glide ed baetan na saray nota",
+      "sectionEnvelope": "Say lebel na tanol ed ilalabas na panaon"
+    },
+    "pam": {
+      "attack": "Oras ning pamagtas ning tigtigan",
+      "release": "Oras ning pamag-fade-out ning tigtigan",
+      "gain": "Antas ning tigtigan",
+      "feedback": "Echo ulit-ulit",
+      "glide": "mag glide pilatan da reng tala",
+      "sectionEnvelope": "Antas ning tigtigan keng panaun"
+    },
+    "pap": {
+      "attack": "Ora di subida di zonido",
+      "release": "Ora di fade-out di zonido",
+      "gain": "Nivel di zonido",
+      "feedback": "Echo ta ripití",
+      "glide": "Glide entre nota",
+      "sectionEnvelope": "Nivel di zonido den transkurso di tempu"
+    },
+    "ps": {
+      "attack": "د غږ پورته کولو وخت",
+      "release": "د غږ ختمیدو وخت",
+      "gain": "د غږ کچه",
+      "feedback": "اکو تکراریږي",
+      "glide": "د نوټونو تر مینځ ګلیډ کړئ",
+      "sectionEnvelope": "د وخت په تیریدو سره د غږ کچه"
+    },
+    "quz": {
+      "attack": "T’uqyay wichariy pacha",
+      "release": "T’uqyay chinkachiy pacha",
+      "gain": "Nivel de sonido nisqa",
+      "feedback": "Eco nisqa yapamanta rimarin",
+      "glide": "Notakuna chawpipi llimp’iy",
+      "sectionEnvelope": "Tiempowan uyarinapaq nivel",
+      "tone": "T’uqyaypa tono colornin"
+    },
+    "rom": {
+      "attack": "Vrama e vazdipnaski e avaziski",
+      "release": "Vrama te xasarel pes o avazi",
+      "gain": "Nivelo e avazimasko",
+      "feedback": "Echo repetisarel",
+      "glide": "Phiren maškar e nota",
+      "sectionEnvelope": "O nivelo e avazimasko ano vaxt"
+    },
+    "sa": {
+      "attack": "शब्दोदयकालः",
+      "release": "ध्वनि फीका-आउट समय",
+      "gain": "ध्वनिस्तर",
+      "feedback": "प्रतिध्वनिः पुनरावृत्तिः भवति",
+      "glide": "स्वराणां मध्ये स्लाइड् कुर्वन्तु",
+      "sectionEnvelope": "कालान्तरे ध्वनिस्तरः"
+    },
+    "sah": {
+      "attack": "Тыас тахсар кэмэ",
+      "release": "Тыас умуллар кэмэ",
+      "gain": "Тыас таһыма",
+      "feedback": "Эхо хатыланар",
+      "glide": "Ноталар икки ардыларыгар сүүрүү",
+      "sectionEnvelope": "Кэм ааһарынан тыас таһыма"
+    },
+    "sd": {
+      "attack": "آواز اڀرڻ وقت",
+      "release": "آواز ختم ٿيڻ جو وقت",
+      "gain": "آواز جي سطح",
+      "feedback": "گونج ورجائي ٿي",
+      "glide": "نوٽس جي وچ ۾ چمڪيو",
+      "sectionEnvelope": "آواز جي سطح وقت تي"
+    },
+    "se": {
+      "attack": "Jietnaloktema áigi",
+      "release": "Jietna jávkanáigi",
+      "gain": "Jietnadássi",
+      "feedback": "Echo fas joatká",
+      "glide": "Čuohpa notáhtaid gaskkas",
+      "sectionEnvelope": "Jietnadássi áiggi mielde"
+    },
+    "si": {
+      "attack": "ශබ්ද නැගීමේ කාලය",
+      "release": "ශබ්දය මැකී යන කාලය",
+      "gain": "ශබ්ද මට්ටම",
+      "feedback": "දෝංකාරය පුනරුච්චාරණය කරයි",
+      "glide": "සටහන් අතර ලිස්සා යන්න",
+      "sectionEnvelope": "කාලයත් සමඟ ශබ්ද මට්ටම"
+    },
+    "sk": {
+      "attack": "Čas nárastu zvuku",
+      "release": "Čas doznievania zvuku",
+      "gain": "Hladina zvuku",
+      "feedback": "Ozvena sa opakuje",
+      "glide": "Prechádzať medzi poznámkami",
+      "sectionEnvelope": "Hladina zvuku v priebehu času"
+    },
+    "sl": {
+      "attack": "Čas vzpona zvoka",
+      "release": "Čas izginjanja zvoka",
+      "gain": "Raven zvoka",
+      "feedback": "Odmev se ponavlja",
+      "glide": "Drsenje med notami",
+      "sectionEnvelope": "Raven zvoka skozi čas"
+    },
+    "sm": {
+      "attack": "Taimi si'i leo",
+      "release": "Taimi e mou atu leo",
+      "gain": "Tulaga leo",
+      "feedback": "Toe fai si'uleo",
+      "glide": "Fa'ase'e i le va o fa'amatalaga",
+      "sectionEnvelope": "Tulaga leo i le aluga o taimi"
+    },
+    "so": {
+      "attack": "Waqtiga kor u qaadista codka",
+      "release": "Waqti gabaabsi sanqadha",
+      "gain": "Heerka codka",
+      "feedback": "Echo ayaa ku celisay",
+      "glide": "U dhex gal qoraallada",
+      "sectionEnvelope": "Heerka dhawaaqa waqti ka dib"
+    },
+    "sq": {
+      "attack": "Koha e ngritjes së zërit",
+      "release": "Koha e zbehjes së zërit",
+      "gain": "Niveli i zërit",
+      "feedback": "Echo përsëritet",
+      "glide": "Rrëshqitje mes shënimeve",
+      "sectionEnvelope": "Niveli i zërit me kalimin e kohës"
+    },
+    "st": {
+      "attack": "Nako ea ho phahama ha molumo",
+      "release": "Nako ea ho felloa ke molumo",
+      "gain": "Boemo ba molumo",
+      "feedback": "Echo ea pheta",
+      "glide": "Tsamaea lipakeng tsa lintlha",
+      "sectionEnvelope": "Boemo ba molumo ka nako"
+    },
+    "su": {
+      "attack": "Waktu naék sora",
+      "release": "Waktu ngaleungit sora",
+      "gain": "Tingkat sora",
+      "feedback": "Gema malikan deui",
+      "glide": "Glide antara catetan",
+      "sectionEnvelope": "Tingkat sora kana waktosna",
+      "tone": "Warna nada sora"
+    },
+    "sw": {
+      "attack": "Wakati wa kupanda kwa sauti",
+      "release": "Muda wa kufifia kwa sauti",
+      "gain": "Kiwango cha sauti",
+      "feedback": "Mwangwi unajirudia",
+      "glide": "Telezesha kati ya vidokezo",
+      "sectionEnvelope": "Kiwango cha sauti kwa muda",
+      "tone": "Rangi ya sauti ya sauti"
+    },
+    "ta": {
+      "attack": "ஒலி எழும் நேரம்",
+      "release": "ஒலி மறையும் நேரம்",
+      "gain": "ஒலி நிலை",
+      "feedback": "எதிரொலி மீண்டும்",
+      "glide": "குறிப்புகளுக்கு இடையில் சறுக்கு",
+      "sectionEnvelope": "காலப்போக்கில் ஒலி நிலை"
+    },
+    "te": {
+      "attack": "ధ్వని పెరుగుదల సమయం",
+      "release": "సౌండ్ ఫేడ్ అవుట్ సమయం",
+      "gain": "ధ్వని స్థాయి",
+      "feedback": "ప్రతిధ్వని పునరావృతమవుతుంది",
+      "glide": "నోట్ల మధ్య గ్లైడ్ చేయండి",
+      "sectionEnvelope": "కాలక్రమేణా ధ్వని స్థాయి"
+    },
+    "tet": {
+      "attack": "Tempu sa'e lian nian",
+      "release": "Tempu atu lakon lian",
+      "gain": "Nivel son",
+      "feedback": "Eko repete",
+      "glide": "La'o entre nota sira",
+      "sectionEnvelope": "Nivel son nian iha tempu"
+    },
+    "tg": {
+      "attack": "Вақти баландшавии садо",
+      "release": "Вақти хомӯшии садо",
+      "gain": "Сатҳи садо",
+      "feedback": "Эхо такрор мешавад",
+      "glide": "Дар байни қайдҳо гузаред",
+      "sectionEnvelope": "Сатҳи садо бо мурури замон"
+    },
+    "th": {
+      "attack": "เวลาเสียงขึ้น",
+      "release": "เวลาที่เสียงจะจางหายไป",
+      "gain": "ระดับเสียง",
+      "feedback": "เสียงสะท้อนซ้ำ",
+      "glide": "เลื่อนไปมาระหว่างโน้ต",
+      "sectionEnvelope": "ระดับเสียงเมื่อเวลาผ่านไป"
+    },
+    "ti": {
+      "attack": "ድምጺ ምልዓል ግዜ",
+      "release": "ድምጺ ዝሃስስ ግዜ",
+      "gain": "ደረጃ ድምጺ",
+      "feedback": "መቓልሕ ይደግም",
+      "glide": "ኣብ መንጎ ኖታታት ስላይድ ግበር",
+      "sectionEnvelope": "ደረጃ ድምጺ ምስ ግዜ"
+    },
+    "to": {
+      "attack": "Taimi hake 'o e le'o",
+      "release": "Taimi 'o e 'osi 'a e le'o",
+      "gain": "Levolo le'o",
+      "feedback": "ʻOku toe lea ʻaki ʻe Echo",
+      "glide": "Glide 'i he vaha'a 'o e ngaahi nota",
+      "sectionEnvelope": "Levolo 'o e le'o 'i he taimi"
+    },
+    "tpi": {
+      "attack": "Taim bilong krai",
+      "release": "Taim bilong pinisim krai",
+      "gain": "Level bilong krai",
+      "feedback": "Echo i save mekim gen",
+      "glide": "Glaid namel long ol not",
+      "sectionEnvelope": "Level bilong krai long taim"
+    },
+    "ts": {
+      "attack": "Nkarhi wa ku tlakuka ka mpfumawulo",
+      "release": "Nkarhi wa ku nyamalala ka mpfumawulo",
+      "gain": "Level ya mpfumawulo",
+      "feedback": "Echo yi phindha-phindha",
+      "glide": "Glide exikarhi ka tinotsi",
+      "sectionEnvelope": "Mpfumawulo hi ku famba ka nkarhi"
+    },
+    "tyv": {
+      "attack": "Үннүң көдүрлүүшкүн үези",
+      "release": "Үннүң өжүп каар үези",
+      "gain": "Үн деңнели",
+      "feedback": "Эхо катаптап турар",
+      "glide": "Ноталар аразынга чайганып турар",
+      "sectionEnvelope": "Үениң аайы-биле үннүң деңнели"
+    },
+    "udm": {
+      "attack": "Куаралэн ӝутскемез дыр",
+      "release": "Куараез ыштон дыр",
+      "gain": "Куара уровень",
+      "feedback": "Эхо повторяется",
+      "glide": "Нотаос вискын лобӟыны",
+      "sectionEnvelope": "Дыр ортчемъя куаралэн уровенез"
+    },
+    "uz": {
+      "attack": "Ovoz ko'tarilish vaqti",
+      "release": "Ovozni o'chirish vaqti",
+      "gain": "Ovoz darajasi",
+      "feedback": "Echo takrorlanadi",
+      "glide": "Eslatmalar orasida sirpanish",
+      "sectionEnvelope": "Vaqt o'tishi bilan tovush darajasi"
+    },
+    "vec": {
+      "attack": "Tempo de cresita del son",
+      "release": "Tempo de sbiadimento del suono",
+      "gain": "Liveło de son",
+      "feedback": "Eco se ripete",
+      "glide": "Scolare tra łe note",
+      "sectionEnvelope": "Liveło de son nel tenpo"
+    },
+    "xh": {
+      "attack": "Ixesha lokunyuka kwesandi",
+      "release": "Ixesha lokuphela komsindo",
+      "gain": "Inqanaba lesandi",
+      "feedback": "I-Echo iyaphinda",
+      "glide": "Gqibezela phakathi kwamanqaku",
+      "sectionEnvelope": "Inqanaba lesandi ngokuhamba kwexesha"
+    },
+    "ydd": {
+      "attack": "געזונט העכערונג צייַט",
+      "release": "געזונט וועלקן-אויס צייט",
+      "gain": "געזונט מדרגה",
+      "feedback": "עקאָו ריפּיץ",
+      "glide": "גליטשן צווישן הערות",
+      "sectionEnvelope": "געזונט מדרגה איבער צייַט"
+    },
+    "yo": {
+      "attack": "Ohun soke akoko",
+      "release": "Ohun ipare-jade akoko",
+      "gain": "Ipele ohun",
+      "feedback": "Echo tun ṣe",
+      "glide": "Rin laarin awọn akọsilẹ",
+      "sectionEnvelope": "Ohun ipele lori akoko"
+    },
+    "yua": {
+      "attack": "K'iinil u líik'il juum",
+      "release": "K'iinil u xu'ulul u juum",
+      "gain": "Nivel u juum",
+      "feedback": "Echo ku ka'a beetik",
+      "glide": "Deslizar ichil le notas",
+      "sectionEnvelope": "Nivel u juum ichil le k'iino'obo'"
+    },
+    "zu": {
+      "attack": "Isikhathi sokukhuphuka komsindo",
+      "release": "Isikhathi sokuphela komsindo",
+      "gain": "Izinga lomsindo",
+      "feedback": "I-Echo iyaphinda",
+      "glide": "Shelelezisa phakathi kwamanothi",
+      "sectionEnvelope": "Izinga lomsindo ngokuhamba kwesikhathi"
+    },
+    "brx": {
+      "attack": "रिंसारनाय रिंसारनाय सम।",
+      "release": "रिंसारनाय फेद-आउट सम।",
+      "gain": "रिंसारथि थाखो।",
+      "feedback": "इक 'आ खालामफिनदों।",
+      "glide": "देंखोआरि न 'टफोरनि गेजेराव गोजाव।",
+      "sectionEnvelope": "समजों लोगोसे रिंसारथि थाखो।",
+      "tone": "रिंसारथिनि गाबखौ गाब हो।"
+    },
+    "dsb": {
+      "attack": "Cas stupanja zuka",
+      "release": "Cas wuklinanja zuka",
+      "gain": "Zukowy staw",
+      "feedback": "Echo se wóspjetujo",
+      "glide": "Suwaś se mjazy muzikowymi zukami",
+      "sectionEnvelope": "Zukowy staw w běgu casa",
+      "tone": "Zukowa barwa"
+    },
+    "hne": {
+      "attack": "ध्वनि वृद्धि समय",
+      "release": "ध्वनि म फीकापन समय",
+      "gain": "ध्वनि स्तर",
+      "feedback": "इको दोहराव",
+      "glide": "संगीत नोट के बीच स्लाइड",
+      "sectionEnvelope": "समय के साथ ध्वनि स्तर",
+      "tone": "ध्वनि के टोन रंग"
+    },
+    "hsb": {
+      "attack": "Čas stupanja zwuka",
+      "release": "Zwukowy wuklinjenski čas",
+      "gain": "zwukowy staw",
+      "feedback": "Echo wospjetuje",
+      "glide": "Mjez notami so suwać",
+      "sectionEnvelope": "Zwukowy staw w běhu časa",
+      "tone": "Zwukowa barba zwuka"
+    },
+    "ikt": {
+      "attack": "Nipaa qulvaqtirninga",
+      "release": "Nipaa nipaiqpaliayuq",
+      "gain": "Nivyaarutaa",
+      "feedback": "Echo utiffaaqtuq",
+      "glide": "Ingilralutit qitqani atuqtuuyap naunaitkutait",
+      "sectionEnvelope": "Nivjaarninga qakunguraangat",
+      "tone": "Nipaa kalaa nipaa"
+    },
+    "mww": {
+      "attack": "Lub sij hawm uas suab nrov zuj zus",
+      "release": "Lub sij hawm uas suab yau zuj zus",
+      "gain": "Theem suab",
+      "feedback": "Suab ncha rov qab",
+      "glide": "Txav suab maj mam ntawm ob lub suab",
+      "sectionEnvelope": "Theem suab hloov raws sij hawm",
+      "tone": "Yam ntxwv ntawm lub suab"
+    },
+    "otq": {
+      "attack": "Pa subida nzu̲nt'i",
+      "release": "Pa fundido ya nzu̲nt'i",
+      "gain": "Za̲ ár nthe̲ nzu̲nt'i",
+      "feedback": "eco ar repite",
+      "glide": "Deslizamiento ja ya notas musicales",
+      "sectionEnvelope": "Za̲ ár nthe̲ nzu̲nt'i ko ar pa",
+      "tone": "Ar njät'i wa ar ñhöñhö ar nzu̲nt'i"
+    },
+    "sc": {
+      "attack": "Tempu de crèschida de su sonu",
+      "release": "Tempu de calada de su sonu",
+      "gain": "Livellu de su sonu",
+      "feedback": "Repetitziones de s'eco",
+      "glide": "Passàgiu graduale intre sas notas",
+      "sectionEnvelope": "Livellu de su sonu in su tempus",
+      "tone": "Timbru de su sonu"
+    },
+    "tlh-Latn": {
+      "attack": "HoSchoHmeH wab poH",
+      "release": "pujchoHmeH wab poH",
+      "gain": "wab HoS",
+      "feedback": "ya'rISmey",
+      "glide": "'awtIrmey jojDaq QIt choH",
+      "sectionEnvelope": "choHbogh wab HoS",
+      "tone": "wab Segh"
+    }
+  },
+  "additionalProvidersByRoute": {
+    "brx": {
+      "target": "brx",
+      "provider": "Wikimedia MinT / indictrans2-en-indic",
+      "sourceLanguage": "en",
+      "source": "https://translate.wmcloud.org/docs"
+    },
+    "dsb": {
+      "target": "dsb",
+      "provider": "ImTranslator / Paralink public translation interface",
+      "verifiedLanguage": "Lower Sorbian",
+      "sourceLanguage": "en",
+      "source": "https://translation2.paralink.com/"
+    },
+    "hne": {
+      "target": "hne",
+      "provider": "Wikimedia MinT / nllb200-600M",
+      "sourceLanguage": "en",
+      "source": "https://translate.wmcloud.org/docs"
+    },
+    "hsb": {
+      "target": "hsb",
+      "provider": "ImTranslator / Paralink public translation interface",
+      "verifiedLanguage": "Upper Sorbian",
+      "sourceLanguage": "en",
+      "source": "https://translation2.paralink.com/"
+    },
+    "ikt": {
+      "target": "ikt",
+      "provider": "ImTranslator / Paralink public translation interface",
+      "verifiedLanguage": "Inuinnaqtun",
+      "sourceLanguage": "en",
+      "source": "https://translation2.paralink.com/"
+    },
+    "mww": {
+      "target": "mww",
+      "sourceLanguage": "en",
+      "provider": "Direct editorial translation",
+      "review": "Contextual musical/DSP terms and operations"
+    },
+    "otq": {
+      "target": "otq",
+      "provider": "ImTranslator / Paralink public translation interface",
+      "verifiedLanguage": "Quertaro Otomi",
+      "sourceLanguage": "en",
+      "source": "https://translation2.paralink.com/"
+    },
+    "sc": {
+      "target": "sc",
+      "sourceLanguage": "en",
+      "provider": "Direct editorial translation",
+      "review": "Contextual musical/DSP terms and operations"
+    },
+    "tlh-Latn": {
+      "target": "tlh-Latn",
+      "provider": "ImTranslator / Paralink public translation interface",
+      "verifiedLanguage": "Klingon (Latin)",
+      "sourceLanguage": "en",
+      "source": "https://translation2.paralink.com/",
+      "review": "Contextual musical/DSP terms and operations"
+    }
+  }
+}

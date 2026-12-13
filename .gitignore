@@ -1,0 +1,13 @@
+/build/
+/build-coverage/
+/work/
+__pycache__/
+/build-macos/
+/.ci-tools/
+/.deps/
+/dist/
+/.codex/
+/AGENTS.md
+/docs/VALIDACION.md
+*.profraw
+*.profdata

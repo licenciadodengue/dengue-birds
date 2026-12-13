@@ -1,0 +1,93 @@
+{
+  "sources": {
+    "power": {
+      "file": "dengue-power/assets/copy.json",
+      "sha256": "e2ed96647987564fdb0d98214506516b3aee7fb521a87d258858fd5034023752"
+    },
+    "voice": {
+      "file": "dengue-voz/assets/ui-copy.json",
+      "sha256": "8574ff60859edf254aca99fe0572740d5129836ac1d041aa4b5f1ba5184e3f8b"
+    },
+    "lab": {
+      "file": "dengue-lab/assets/copy.json",
+      "sha256": "9bd8cb8d817acb536cc98e03ac0db6a6b351b32dd3ddae4cc4abfcb4065cab1a"
+    }
+  },
+  "languageInventory": {
+    "file": "dengue-power/assets/language-options.json",
+    "sha256": "b9866bf30674ad28c4fed1e573fd16f7476674a2ce901168ad0375fd1df4a133"
+  },
+  "dictionaryFields": {
+    "power": {
+      "language": "language",
+      "vowel": "vowel",
+      "voice": "voice",
+      "glide": "glide",
+      "vibrato": "vibrato",
+      "attack": "attack",
+      "release": "release",
+      "echo": "delay",
+      "time": "time",
+      "feedback": "feedback",
+      "gain": "volume"
+    },
+    "voice": {
+      "drive": "galacticDrive",
+      "space": "galacticReverb",
+      "sectionEffects": "effect",
+      "sectionOutput": "output"
+    },
+    "lab": {
+      "preview": "preview",
+      "note": "note"
+    }
+  },
+  "alternateSourceFields": {
+    "language": [
+      "lab",
+      "language"
+    ],
+    "gain": [
+      "lab",
+      "volume"
+    ],
+    "time": [
+      "voice",
+      "galacticDelayTime"
+    ],
+    "echo": [
+      "voice",
+      "galacticDelay"
+    ]
+  },
+  "appliedAlternatesByRoute": {
+    "la": [
+      "language",
+      "gain"
+    ],
+    "ky": [
+      "language",
+      "gain",
+      "time",
+      "echo"
+    ],
+    "mad": [
+      "gain"
+    ],
+    "arz": [
+      "language",
+      "gain",
+      "time",
+      "echo"
+    ]
+  },
+  "additionalStrings": "birds-extra.json; production details in extra-notes.json",
+  "contextualSources": "birds-context.json records isolated music terminology with an explicit audio context, requested language code and translation method.",
+  "KlingonTerminology": [
+    "https://www.kli.org/about-klingon/new-klingon-words/all/",
+    "https://lists.kli.org/archives/list/tlhingan-hol%40lists.kli.org/thread/5LT4FBZYGRWDMCJKP2NCNRV644LD5B6J/",
+    "https://lists.kli.org/archives/list/tlhingan-hol%40lists.kli.org/thread/OMBOAXPZW25EY6MBJB4UFXG3XG2WVFUN/"
+  ],
+  "editorialChanges": "birds-corrections.json; Birds-specific audio terminology, Argentine and European Spanish copy, and corrections of inherited literal translations.",
+  "quality": "The 176 tables are stored locally and usable offline. Shared controls inherit the project catalogs, which include machine translations, international musical terms and untranslated technical loanwords. No independent native-speaker review is claimed."
+}

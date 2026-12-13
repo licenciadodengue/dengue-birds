@@ -1,0 +1,1732 @@
+{
+  "es": {
+    "provider": "Project editorial translation",
+    "target": "es",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "es-ES": {
+    "provider": "Project editorial translation",
+    "target": "es-ES",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "en": {
+    "provider": "English source",
+    "target": "en",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "ru": {
+    "provider": "Project editorial translation",
+    "target": "ru",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "la": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "la",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ja": {
+    "provider": "Project editorial translation",
+    "target": "ja",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "it": {
+    "provider": "Project editorial translation",
+    "target": "it",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "fr": {
+    "provider": "Project editorial translation",
+    "target": "fr",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "de": {
+    "provider": "Project editorial translation",
+    "target": "de",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "nl": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "nl",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "zh": {
+    "provider": "Project editorial translation",
+    "target": "zh",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "zh-Hant": {
+    "provider": "Project editorial translation",
+    "target": "zh-Hant",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "pt": {
+    "provider": "Project editorial translation",
+    "target": "pt",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "pt-PT": {
+    "provider": "Project editorial translation",
+    "target": "pt-PT",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "ca": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ca",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "eu": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "eu",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "gn": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "gn",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "quz": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "qu",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "cmn-Hans": {
+    "provider": "Project editorial translation",
+    "target": "cmn-Hans",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "yue-Hant": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "yue",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ko": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ko",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ach": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ach",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "aa": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "aa",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "af": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "af",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sq": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sq",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "alz": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "alz",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "am": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "am",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ar": {
+    "provider": "Project editorial translation",
+    "target": "ar",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "hy": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "hy",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "az": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "az",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bm": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bm",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bci": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bci",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bts": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bts",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "be": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "be",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bn": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bn",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bew": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bew",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bik": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bik",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bs": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bs",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "br": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "br",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bg": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bg",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bua": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bua",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ceb": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ceb",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ch": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ch",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ny": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ny",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "cv": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "cv",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "co": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "co",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "hr": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "hr",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "cs": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "cs",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "da": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "da",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "dov": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "dov",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "dyu": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "dyu",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "eo": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "eo",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "et": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "et",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ee": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ee",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "fil": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "tl",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "fi": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "fi",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "fon": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "fon",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "fr-CA": {
+    "provider": "Project editorial translation",
+    "target": "fr-CA",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "fy": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "fy",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "gl": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "gl",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ka": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ka",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "el": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "el",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "gu": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "gu",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ht": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ht",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "cnh": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "cnh",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ha": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ha",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "haw": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "haw",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "he": {
+    "provider": "Project editorial translation",
+    "target": "he",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed."
+  },
+  "hil": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "hil",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "hi": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "hi",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "hmn": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "hmn",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "hu": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "hu",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "is": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "is",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ilo": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ilo",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "id": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "id",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ga": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ga",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "jv": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "jw",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "kn": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "kn",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "pam": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "pam",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "kk": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "kk",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "km": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "km",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "gom": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "gom",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "kri": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "kri",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ku": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ku",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ckb": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ckb",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ky": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ky",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "lo": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "lo",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ltg": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ltg",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "lv": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "lv",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "li": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "li",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ln": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ln",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "lt": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "lt",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "lg": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "lg",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "lb": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "lb",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mk": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mk",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mad": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mad",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mak": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mak",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mg": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mg",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ms": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ms",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ms-Arab": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ms-Arab",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ml": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ml",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mam": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mam",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mi": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mi",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mr": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mr",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mh": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mh",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mfe": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mfe",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "chm": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "chm",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "lus": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "lus",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "mn": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "mn",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "nhe": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "nhe",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "nr": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "nr",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ne": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ne",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "no": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "no",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "oc": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "oc",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "om": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "om",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "os": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "os",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "pag": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "pag",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "pap": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "pap",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ps": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ps",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "fa": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "fa",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "pl": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "pl",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "pa": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "pa",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "rom": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "rom",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ro": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ro",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "se": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "se",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sm": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sm",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sa": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sa",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "gd": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "gd",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "nso": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "nso",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "st": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "st",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sd": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sd",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "si": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "si",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sk": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sk",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sl": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sl",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "so": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "so",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "su": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "su",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sw": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sw",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sv": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sv",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "tg": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "tg",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ta": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ta",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "te": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "te",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "tet": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "tet",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "th": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "th",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "bo": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "bo",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ti": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ti",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "tpi": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "tpi",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "to": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "to",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "lua": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "lua",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ts": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ts",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "tr": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "tr",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "tyv": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "tyv",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "ak": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "ak",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "udm": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "udm",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "uk": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "uk",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "uz": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "uz",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "vec": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "vec",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "vi": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "vi",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "cy": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "cy",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "xh": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "xh",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "sah": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "sah",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "yo": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "yo",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "yua": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "yua",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "timbreSource": "Tone colour of the sound",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "zu": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "zu",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  },
+  "brx": {
+    "provider": "Wikimedia MinT / indictrans2-en-indic",
+    "sourceLanguage": "en",
+    "target": "brx",
+    "source": "https://translate.wmcloud.org/docs",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "dsb": {
+    "provider": "ImTranslator / Paralink public translation interface with keyboard and audio terminology edits",
+    "sourceLanguage": "en",
+    "target": "dsb",
+    "source": "https://translation2.paralink.com/",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "hne": {
+    "provider": "Wikimedia MinT / nllb200-600M",
+    "sourceLanguage": "en",
+    "target": "hne",
+    "source": "https://translate.wmcloud.org/docs",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "hsb": {
+    "provider": "ImTranslator / Paralink public translation interface",
+    "sourceLanguage": "en",
+    "target": "hsb",
+    "source": "https://translation2.paralink.com/",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "ikt": {
+    "provider": "ImTranslator / Paralink public translation interface with keyboard and audio terminology edits",
+    "sourceLanguage": "en",
+    "target": "ikt",
+    "source": "https://translation2.paralink.com/",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "mww": {
+    "provider": "Direct editorial translation (White Hmong / Hmoob Dawb)",
+    "sourceLanguage": "en",
+    "target": "mww",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "otq": {
+    "provider": "ImTranslator / Paralink public translation interface with keyboard and audio terminology edits",
+    "sourceLanguage": "en",
+    "target": "otq",
+    "source": "https://translation2.paralink.com/",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "tlh-Latn": {
+    "provider": "ImTranslator / Paralink public translation interface with keyboard and audio terminology edits; editorial Klingon wording checked against Klingon Language Institute glossary",
+    "sourceLanguage": "en",
+    "target": "tlh-Latn",
+    "source": "https://translation2.paralink.com/",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "emptyBankReview": "Single negative construction: no bird species are present."
+  },
+  "arz": {
+    "provider": "Wikimedia MinT / nllb200-600M with direct editorial translation",
+    "sourceLanguage": "en",
+    "target": "arz",
+    "source": "https://translate.wmcloud.org/docs",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "nn": {
+    "provider": "Wikimedia MinT / nllb200-600M with direct editorial translation",
+    "sourceLanguage": "en",
+    "target": "nn",
+    "source": "https://translate.wmcloud.org/docs",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "sc": {
+    "provider": "Wikimedia MinT / nllb200-600M with direct editorial translation",
+    "sourceLanguage": "en",
+    "target": "sc",
+    "source": "https://translate.wmcloud.org/docs",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes."
+  },
+  "sr-Latn": {
+    "provider": "Project editorial translation",
+    "target": "sr-Latn",
+    "sourceLanguage": "en",
+    "quality": "Localized for an audio instrument. No independent native-speaker review is claimed.",
+    "script": "Serbian Latin, including č, ć, ž, š and đ."
+  },
+  "ydd": {
+    "provider": "Google Translate",
+    "sourceLanguage": "en",
+    "target": "yi",
+    "method": "matched original text of every response segment against its source field",
+    "quality": "Machine-assisted interface translation; no independent native-speaker review.",
+    "technicalLabel": "X/Y denotes the two control axes.",
+    "envelopeSource": "Amplitude envelope",
+    "padHelpSource": "Drag or use the arrow keys to change the note (X) and the tone colour (Y). Hold the space bar to hear the note."
+  }
+}

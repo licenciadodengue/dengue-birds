@@ -1,0 +1,97 @@
+spec:
+  inputs:
+    CI_BIRDS_LINUX_COVERAGE:
+      options: ["0", "1"]
+      default: "0"
+    CI_BIRDS_PACKAGE_MACOS:
+      options: ["0", "1"]
+      default: "0"
+---
+include:
+  - template: Jobs/Secret-Detection.latest.gitlab-ci.yml
+
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS && $CI_PIPELINE_SOURCE == "push"'
+      when: never
+    - if: '$CI_COMMIT_BRANCH && $CI_PIPELINE_SOURCE == "push"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api")'
+    - when: never
+
+default:
+  interruptible: true
+
+variables:
+  MAC_RUNNER_TAG: "saas-macos-medium-m1"
+  CMAKE_BUILD_PARALLEL_LEVEL: "2"
+  BIRDS_LINUX_COVERAGE_REQUESTED: "$[[ inputs.CI_BIRDS_LINUX_COVERAGE ]]"
+  BIRDS_MACOS_PACKAGE_REQUESTED: "$[[ inputs.CI_BIRDS_PACKAGE_MACOS ]]"
+
+catalog:
+  image: python:3.11-slim-bookworm
+  timeout: 5 minutes
+  script:
+    - python tests/check_bird_names.py
+    - python tools/pack.py assets "/tmp/Dengue Birds.bank" --strict
+    - python tools/check_release_privacy.py assets material "/tmp/Dengue Birds.bank"
+
+secret_detection:
+  timeout: 5 minutes
+  artifacts:
+    expire_in: 3 days
+
+coverage-linux:
+  image: debian:bookworm-slim
+  timeout: 25 minutes
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $BIRDS_LINUX_COVERAGE_REQUESTED == "1"'
+  variables:
+    CC: clang
+    CXX: clang++
+  cache:
+    key:
+      files: [CMakeLists.txt]
+    paths: [".deps/"]
+  script:
+    - apt-get update
+    - >-
+      apt-get install -y --no-install-recommends ca-certificates clang cmake git
+      libasound2-dev libclang-rt-14-dev libfontconfig1-dev libfreetype6-dev libgl1-mesa-dev
+      libx11-dev libxcomposite-dev libxcursor-dev libxext-dev libxfixes-dev libxi-dev
+      libxinerama-dev libxrandr-dev libxrender-dev llvm ninja-build openbox pkg-config
+      python3 xauth xvfb
+    - cmake -G Ninja -S . -B build-coverage -DCMAKE_BUILD_TYPE=Release -DBIRDS_COVERAGE=ON -DFETCHCONTENT_BASE_DIR="$CI_PROJECT_DIR/.deps"
+    - xvfb-run -a bash -c 'openbox >/tmp/openbox.log 2>&1 & sleep 1; cmake --build build-coverage --target birds_coverage'
+
+package-macos:
+  tags: ["$MAC_RUNNER_TAG"]
+  interruptible: false
+  image: macos-26-xcode-26
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "web" || $CI_PIPELINE_SOURCE == "api") && $BIRDS_MACOS_PACKAGE_REQUESTED == "1"'
+  resource_group: macos-release
+  timeout: 40 minutes
+  script:
+    - test "$(uname -s)" = Darwin
+    - export ARCH="$(uname -m)"
+    - case "$ARCH" in arm64|x86_64) ;; *) exit 1 ;; esac
+    - |
+      # Pedalboard provides native Intel wheels through Python 3.13.
+      PYTHON=python3
+      if [ "$ARCH" = x86_64 ]; then PYTHON=python3.13; fi
+      "$PYTHON" -m venv .ci-tools
+    - source .ci-tools/bin/activate
+    - test "$(python -c 'import platform; print(platform.machine())')" = "$ARCH"
+    - 'python -m pip install --only-binary=:all: cmake==3.31.6 ninja==1.13.0 numpy==2.4.6 pedalboard==0.9.22'
+    - python tests/check_bird_names.py
+    - cmake -G Ninja -S . -B build-macos -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES="$ARCH" -DCMAKE_OSX_DEPLOYMENT_TARGET=15.0 -DPython3_EXECUTABLE="$(command -v python)"
+    - cmake --build build-macos
+    - ctest --test-dir build-macos --output-on-failure
+    - python tests/check_opening_accents.py "material/Dengue Birds input.bank" "build-macos/bank/Dengue Birds.bank"
+    - python tools/package-macos.py build-macos
+  artifacts:
+    expire_in: 3 days
+    paths:
+      - dist/Dengue-Birds-*-macOS-*.zip
+      - dist/Dengue-Birds-*-macOS-*.json

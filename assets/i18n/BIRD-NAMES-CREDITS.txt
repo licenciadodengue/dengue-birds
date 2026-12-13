@@ -1,0 +1,31 @@
+DENGUE BIRDS — NOMBRES DE ESPECIES
+
+La selección reúne nombres vernáculos de 65 especies identificadas por su binomio científico. Cuando las fuentes consultadas carecen de un nombre documentado para el idioma elegido se muestra ese binomio. La tabla separa el nombre visible del identificador de la grabación.
+
+Nombres argentinos
+Los manifiestos de las grabaciones de Dengue Birds aportan los 65 nombres de la interfaz en español de Argentina.
+
+IOC World Bird List v15.2
+Gill, F., D. Donsker & P. Rasmussen (eds.), IOC World Bird List, v15.2, multilingual edition. International Ornithologists Union. Accessed via GBIF 2026-11-27.
+https://doi.org/10.15468/anfqn6
+https://doi.org/10.14344/IOC.ML.15.2
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Se extrajeron los nombres de 65 especies, se asignaron idiomas y se normalizaron espacios y, cuando correspondía, la escritura simplificada o tradicional.
+
+Wikidata
+Wikidata contributors. Etiquetas lingüísticas y nombres comunes del taxón (P1843), consultados el 27 de noviembre de 2026. Las 65 entidades se comprobaron por nombre científico exacto (P225) y rango especie (P105).
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+https://www.wikidata.org/wiki/Wikidata:Data_access
+El archivo bird-names.json del proyecto indica la entidad, la revisión, el idioma de origen y la fuente de cada nombre.
+
+Bánki, O., Roskov, Y., Döring, M., Ower, G., Hernández Robles, D. R., Plata Corredor, C. A., Stjernegaard Jeppesen, T., Örn, A., Pape, T., Hobern, D., Garnett, S., Little, H., DeWalt, R. E., Miller, J., Orrell, T., Aalbu, R., Abbott, J., Abreu, C., Acero P, A., et al. (2026). Catalogue of Life (2026-08-26 XR). Catalogue of Life Foundation, Amsterdam, Netherlands. https://doi.org/10.48580/dgyy9
+https://doi.org/10.48580/dgyy9
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Se seleccionaron nombres vernáculos por idioma y especie; las referencias de uso de GBIF se conservan por término.
+
+Unión Europea — edición griega
+European Union, Commission Regulation (EU) 2026/1383, Annex, Greek edition, Phoenicopterus ruber and Eudocimus ruber.
+https://eur-lex.europa.eu/legal-content/EL/TXT/?uri=OJ:L_202601383
+Reutilización de documentos jurídicos de EUR-Lex para fines comerciales y no comerciales, según la política de reutilización de la Comisión (Decisión 2011/833/UE).
+https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+Se transcribieron los nombres de dos especies.
