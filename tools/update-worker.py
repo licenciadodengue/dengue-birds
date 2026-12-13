@@ -1,14 +1,17 @@
 """Background update worker for the official desktop applications."""
 import argparse
 from contextlib import contextmanager
+import errno
 import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath
 import platform
+import plistlib
 import re
 import shutil
 import stat
+import subprocess
 import tarfile
 import tempfile
 import time
@@ -18,6 +21,8 @@ import zipfile
 
 SITE = "https://licenciadodengue.com"
 PRODUCTS = {"voz": "Dengue Voz", "power": "Dengue Power", "birds": "Dengue Birds", "lab": "DengueLab"}
+MAC_ARCHITECTURES = {"macos-arm64": "arm64", "macos-x86_64": "x86_64"}
+MACH_HEADERS = {"arm64": bytes.fromhex("cffaedfe0c000001"), "x86_64": bytes.fromhex("cffaedfe07000001")}
 VERSION = re.compile(r"(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})")
 SHA256 = re.compile(r"[0-9a-f]{64}")
 MAX_ARCHIVE = 256 * 1024 * 1024
@@ -31,6 +36,8 @@ def version_tuple(value):
 
 
 def archive_name(product, target_platform, version):
+    if target_platform in MAC_ARCHITECTURES:
+        return f"Dengue-{product.capitalize()}-{version}-macOS-{MAC_ARCHITECTURES[target_platform]}.zip"
     if product == "lab":
         suffix = {"windows-x64": "windows-x64.zip", "linux-x64": "linux-x86_64.tar.gz"}
         return f"Dengue-Lab-{version}-{suffix[target_platform]}"
@@ -102,7 +109,7 @@ def relative_name(name):
     return relative
 
 
-def extract_component(archive, name, stage, prefix=()):
+def extract_component(archive, name, stage, prefix=(), macos=False):
     if tarfile.is_tarfile(archive):
         with tarfile.open(archive, "r:gz") as package:
             links = extract_entries(
@@ -121,14 +128,68 @@ def extract_component(archive, name, stage, prefix=()):
                 path.symlink_to(link)
     else:
         with zipfile.ZipFile(archive) as package:
+            aliases = []
+
             def describe(info):
                 mode = info.external_attr >> 16
                 kind = stat.S_IFMT(mode)
                 return (info.filename, info.file_size, mode, info.is_dir(),
                         not info.is_dir() and kind in {0, stat.S_IFREG}, info)
 
-            extract_entries(map(describe, package.infolist()), package.open, name, stage, prefix=prefix)
+            def regular_entries():
+                for info in package.infolist():
+                    if macos and stat.S_ISLNK(info.external_attr >> 16):
+                        parts = relative_name(info.filename).parts
+                        if parts[:len(prefix) + 1] == (*prefix, name):
+                            if info.file_size > 4096:
+                                raise ValueError("Library alias is too long")
+                            aliases.append((stage.joinpath(*parts[len(prefix):]), package.read(info).decode("utf-8")))
+                    else:
+                        yield describe(info)
+
+            if len(package.infolist()) > 10_000:
+                raise ValueError("Too many archive members")
+            extract_entries(regular_entries(), package.open, name, stage, prefix=prefix)
+            add_macos_aliases(stage / name, aliases)
     return stage / name
+
+
+def add_macos_aliases(bundle, aliases):
+    bundle_root = bundle.resolve(strict=True)
+    seen = set()
+    validated = []
+    for path, link in aliases:
+        relative = PurePosixPath(link)
+        locations = list(path.relative_to(bundle).parts[:-1])
+        if relative.is_absolute() or not relative.parts or relative.as_posix() != link:
+            raise ValueError("Unsafe library alias")
+        for part in relative.parts:
+            if part == "..":
+                if not locations:
+                    raise ValueError("Library alias escapes its bundle")
+                locations.pop()
+            else:
+                relative_name(part)
+                locations.append(part)
+        name = str(path.relative_to(bundle)).casefold()
+        if name in seen or path.exists() or path.is_symlink():
+            raise ValueError("Conflicting library alias")
+        seen.add(name)
+        validated.append((path, link))
+    for path, link in sorted(validated, key=lambda item: -len(item[0].parts)):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.symlink_to(link)
+    for path, _ in validated:
+        try:
+            resolved = path.resolve(strict=True)
+        except RuntimeError as error:
+            raise ValueError("Cyclic library alias") from error
+        except OSError as error:
+            if error.errno != errno.ELOOP:
+                raise
+            raise ValueError("Cyclic library alias") from error
+        if not resolved.is_relative_to(bundle_root):
+            raise ValueError("Library alias escapes its bundle")
 
 
 def extract_entries(entries, reader, name, stage, allow_links=False, prefix=()):
@@ -175,6 +236,16 @@ def installation(product, target_platform, running):
     name = PRODUCTS[product]
     if not running.is_absolute() or not running.is_file() or running.resolve() != running:
         raise ValueError("Installation must be a regular local path")
+    if target_platform in MAC_ARCHITECTURES:
+        names = {"Dengue Lab.app"} if product == "lab" else {name + ".vst3"}
+        if product in {"birds", "power"}:
+            names.add(name + ".app")
+        binary = Path("Contents", "MacOS", name)
+        if len(running.parents) >= 3 and running.parents[2].name in names:
+            root = running.parents[2]
+            if root / binary == running:
+                return root, root.name, binary
+        raise ValueError("Unrecognized macOS installation layout")
     windows = target_platform == "windows-x64"
     exe = name + (".exe" if windows else "")
     if product == "lab" and running.name == exe:
@@ -274,12 +345,37 @@ def replace_installation(target, replacement, identity, backup):
         raise
 
 
+def validate_runtime(target, replacement, runtime, target_platform, version):
+    binary = replacement / runtime
+    with binary.open("rb") as image:
+        if target_platform in MAC_ARCHITECTURES:
+            magic = MACH_HEADERS[MAC_ARCHITECTURES[target_platform]]
+        else:
+            magic = b"MZ" if target_platform == "windows-x64" else b"\x7fELF"
+        if image.read(len(magic)) != magic:
+            raise ValueError("Incorrect platform runtime")
+    if target_platform in MAC_ARCHITECTURES:
+        with (target / "Contents/Info.plist").open("rb") as existing:
+            bundle_id = plistlib.load(existing)["CFBundleIdentifier"]
+        with (replacement / "Contents/Info.plist").open("rb") as update:
+            info = plistlib.load(update)
+        if info.get("CFBundleIdentifier") != bundle_id or info.get("CFBundleShortVersionString") != version:
+            raise ValueError("The signed bundle does not match this product and version")
+        result = subprocess.run(
+            ["/usr/bin/codesign", "--verify", "--deep", "--strict", str(replacement)],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30,
+        )
+        if result.returncode:
+            raise ValueError("macOS rejected the bundle's code signature")
+
+
 def apply_update(product, target_platform, running, pid, consent, result, release):
     version, filename, size, checksum = release
     target, payload, runtime = installation(product, target_platform, running)
     # A portable Lab directory may contain user files. Require the original package
     # layout before replacing it, and keep the entire previous version as a backup.
-    if product == "lab" and any(i.name not in {"_internal", running.name} for i in target.iterdir()):
+    macos = target_platform in MAC_ARCHITECTURES
+    if product == "lab" and not macos and any(i.name not in {"_internal", running.name} for i in target.iterdir()):
         raise ValueError("This installation contains additional files")
     backup = target.with_name("." + target.name.replace(".vst3", "") + ".dengue-previous-" + version)
     with install_lock(target), tempfile.TemporaryDirectory(prefix=".dengue-update-", dir=target.parent) as work:
@@ -289,19 +385,19 @@ def apply_update(product, target_platform, running, pid, consent, result, releas
         fetch_archive(filename, size, checksum, archive)
         prefix = ()
         if product == "birds":
-            prefix = ("Windows-x64" if target_platform == "windows-x64" else "Linux-x86_64",)
+            root = archive.stem if macos else ("Windows-x64" if target_platform == "windows-x64" else "Linux-x86_64")
+            prefix = (root,)
             if target == running:
                 bank_name = "Dengue Birds.bank"
                 packaged_bank = extract_component(archive, bank_name, stage, prefix)
                 with packaged_bank.open("rb") as new_bank, target.with_name(bank_name).open("rb") as installed_bank:
                     if hashlib.file_digest(new_bank, "sha256").digest() != hashlib.file_digest(installed_bank, "sha256").digest():
                         raise ValueError("Use the official archive to replace the standalone bank and application together")
-        replacement = extract_component(archive, payload, stage, prefix)
-        binary = replacement / runtime
-        with binary.open("rb") as image:
-            magic = b"MZ" if target_platform == "windows-x64" else b"\x7fELF"
-            if image.read(len(magic)) != magic:
-                raise ValueError("Incorrect platform runtime")
+        if macos:
+            replacement = extract_component(archive, payload, stage, prefix, macos=True)
+        else:
+            replacement = extract_component(archive, payload, stage, prefix)
+        validate_runtime(target, replacement, runtime, target_platform, version)
         if not temp_profile_enabled(consent):
             report(result, "available", version)
             return
@@ -324,21 +420,22 @@ def run(args):
     if temp_profile_enabled(args.consent):
         try:
             apply_update(args.product, args.platform, args.running, args.pid, args.consent, args.result, release)
-        except (OSError, ValueError, tarfile.TarError, zipfile.BadZipFile):
+        except (OSError, ValueError, KeyError, plistlib.InvalidFileException, subprocess.TimeoutExpired, tarfile.TarError, zipfile.BadZipFile):
             report(args.result, "manual", version)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("product", choices=PRODUCTS)
-    parser.add_argument("platform", choices=["windows-x64", "linux-x64"])
+    parser.add_argument("platform", choices=["windows-x64", "linux-x64", *MAC_ARCHITECTURES])
     parser.add_argument("version")
     parser.add_argument("running", type=Path)
     parser.add_argument("pid", type=int)
     parser.add_argument("consent", type=Path)
     parser.add_argument("result", type=Path)
     args = parser.parse_args()
-    if args.pid <= 0 or platform.machine().lower() not in {"amd64", "x86_64"}:
+    architectures = {MAC_ARCHITECTURES[args.platform]} if args.platform in MAC_ARCHITECTURES else {"amd64", "x86_64"}
+    if args.pid <= 0 or platform.machine().lower() not in architectures:
         parser.error("Unsupported platform or process")
     try:
         run(args)

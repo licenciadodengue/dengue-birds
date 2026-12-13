@@ -62,3 +62,45 @@ def stage_update_worker(platform, destinations):
         shutil.copyfile(source, destination / name)
         if platform == "windows":
             shutil.copyfile(source.with_name("UPDATER-NOTICES.txt"), destination / "UPDATER-NOTICES.txt")
+
+
+def macos_helper():
+    """Build a relocatable worker with its own Python runtime on the native Mac runner."""
+    import platform
+    import sysconfig
+
+    work = ROOT / "work/macos-updater"
+    workspace = work / "build"
+    arch = platform.machine()
+    if sys.platform != "darwin" or arch not in {"arm64", "x86_64"}:
+        raise RuntimeError("Build the updater on the matching macOS architecture")
+    subprocess.run([
+        sys.executable, "-m", "PyInstaller", "--noconfirm", "--onefile",
+        "--log-level", "WARN", "--name", "DengueUpdate", "--distpath", str(work),
+        "--workpath", str(workspace), "--specpath", str(workspace),
+        "--target-architecture", arch, str(SOURCE),
+    ], check=True, env={**os.environ, "PYTHONHASHSEED": "0", "SOURCE_DATE_EPOCH": "0"})
+    helper = work / "DengueUpdate"
+    subprocess.run(["/usr/bin/lipo", helper, "-verify_arch", arch], check=True)
+    subprocess.run(["/usr/bin/codesign", "--verify", "--strict", helper], check=True)
+
+    license_paths = [Path(sysconfig.get_path("stdlib")) / "LICENSE.txt",
+                     Path(sys.base_prefix) / "LICENSE.txt", Path(sys.base_prefix) / "LICENSE"]
+    python_license = next(path for path in license_paths if path.is_file())
+    pyinstaller_license = next(
+        path.locate() for path in metadata.files("pyinstaller") if path.name == "COPYING.txt"
+    )
+    helper.with_name("UPDATER-NOTICES.txt").write_bytes(
+        b"CPython runtime\n\n" + python_license.read_bytes()
+        + b"\n\nPyInstaller bootloader\n\n" + pyinstaller_license.read_bytes()
+    )
+    return helper
+
+
+def stage_macos_helper(bundles):
+    helper = macos_helper()
+    for bundle in bundles:
+        helpers = bundle / "Contents/Helpers"
+        helpers.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(helper, helpers / helper.name)
+        shutil.copyfile(helper.with_name("UPDATER-NOTICES.txt"), bundle / "Contents/Resources/UPDATER-NOTICES.txt")

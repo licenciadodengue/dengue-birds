@@ -4,6 +4,10 @@
 #define NOMINMAX
 #endif
 #include <windows.h>
+#elif JUCE_MAC
+#include <dlfcn.h>
+#include <sys/stat.h>
+#include <unistd.h>
 #elif JUCE_LINUX
 #include <unistd.h>
 #endif
@@ -17,11 +21,22 @@ constexpr auto helperName = "DengueUpdate.exe";
 #elif JUCE_LINUX
 constexpr auto platform = "linux-x64";
 constexpr auto helperName = "dengue-update.py";
+#elif JUCE_MAC
+#if JUCE_ARM
+constexpr auto platform = "macos-arm64";
+#else
+constexpr auto platform = "macos-x86_64";
+#endif
+constexpr auto helperName = "DengueUpdate";
 #endif
 
 juce::File getHelper(const juce::File& running)
 {
-#if (JUCE_WINDOWS || JUCE_LINUX) && (JUCE_INTEL && JUCE_64BIT)
+#if JUCE_MAC
+    if (running.getParentDirectory().getFileName() == "MacOS")
+        return running.getParentDirectory().getSiblingFile("Helpers").getChildFile(helperName);
+    return {};
+#elif (JUCE_WINDOWS || JUCE_LINUX) && (JUCE_INTEL && JUCE_64BIT)
     if (running.getParentDirectory().getParentDirectory().getFileName() == "Contents")
         return running.getParentDirectory().getSiblingFile("Resources").getChildFile(helperName);
     return running.getSiblingFile(helperName);
@@ -45,7 +60,16 @@ juce::String executableHeading()
 
 Location Location::installed(const char* product)
 {
+#if JUCE_MAC
+    // JUCE's application path can denote the DAW. Use a symbol in this loaded bundle.
+    Dl_info image {};
+    if (dladdr(reinterpret_cast<const void*>(&getHelper), &image) == 0 || image.dli_fname == nullptr)
+        return {{}, getDirectory(product)};
+    const auto binary = juce::File(juce::String::fromUTF8(image.dli_fname));
+    return {binary, getDirectory(product)};
+#else
     return {juce::File::getSpecialLocation(juce::File::currentApplicationFile), getDirectory(product)};
+#endif
 }
 
 Panel::Panel(const char* productId, const char* installedVersion, const char* page, const char* copy, int copySize,
@@ -154,7 +178,7 @@ void Panel::timerCallback()
 
 void Panel::start()
 {
-#if JUCE_WINDOWS || JUCE_LINUX
+#if JUCE_WINDOWS || JUCE_LINUX || JUCE_MAC
     nextCheck = clock() + sixHoursMs;
     directory.createDirectory();
     if (!directory.isDirectory())
@@ -170,6 +194,20 @@ void Panel::start()
         return;
     args.add(localHelper.getFullPathName());
     const auto pid = GetCurrentProcessId();
+ #elif JUCE_MAC
+    const auto localHelper = directory.getChildFile("DengueUpdate-" + version + "-" + platform);
+    if (localHelper.isSymbolicLink())
+        return;
+    if (!localHelper.existsAsFile()) {
+        juce::TemporaryFile draft(localHelper);
+        const auto temp = draft.getFile();
+        if (!helper.copyFileTo(temp) ||
+            chmod(temp.getFullPathName().toRawUTF8(), S_IRUSR | S_IWUSR | S_IXUSR) != 0 ||
+            !draft.overwriteTargetFileWithTemporary())
+            return;
+    }
+    args.add(localHelper.getFullPathName());
+    const auto pid = getpid();
  #else
     args.add("/usr/bin/python3");
     args.add("-I");

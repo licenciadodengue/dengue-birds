@@ -53,7 +53,11 @@ inline void run(const std::function<void(const dengueUpdates::Location&)>& verif
     const auto state = sandbox.getChildFile("preferences");
     const auto display = sandbox.getChildFile("plug/Contents");
     const auto resources = display.getChildFile("Resources");
+#if JUCE_MAC
+    const auto module = display.getChildFile("MacOS/test");
+#else
     const auto module = display.getChildFile("native/test");
+#endif
     check(module.getParentDirectory().createDirectory().wasOk(), "Create test installation");
     check(resources.createDirectory().wasOk() && state.createDirectory().wasOk(), "Create private test folders");
     check(state.getChildFile("fake-release").replaceWithText("available\n0.9.0\n"), "Write feed fixture");
@@ -71,6 +75,15 @@ inline void run(const std::function<void(const dengueUpdates::Location&)>& verif
 #if JUCE_WINDOWS
     const auto executable = juce::File::getSpecialLocation(juce::File::hostApplicationPath);
     check(executable.copyFileTo(resources.getChildFile("DengueUpdate.exe")), "Stage real child-process fixture");
+#elif JUCE_MAC
+    const auto directory = display.getChildFile("Helpers");
+    check(directory.createDirectory().wasOk(), "Create native helper directory");
+    const auto script = directory.getChildFile("DengueUpdate");
+    const auto fixture = R"(#!/bin/sh
+sleep 0.36
+cp "$(dirname "$7")/fake-release" "$7.tmp" && mv "$7.tmp" "$7"
+)";
+    check(script.replaceWithText(fixture, false, false, "\n"), "Stage macOS child-process fixture");
 #elif JUCE_LINUX
     const auto script = resources.getChildFile("dengue-update.py");
     check(script.replaceWithText("from pathlib import Path\nimport sys, time\ntime.sleep(0.36)\nout = Path(sys.argv[-1])\nout.write_text(out.with_name('fake-release').read_text())\n"),
@@ -196,6 +209,9 @@ inline void run(const std::function<void(const dengueUpdates::Location&)>& verif
         const auto handle = CreateFileW(selection.getFullPathName().toWideCharPointer(), GENERIC_READ,
                                         FILE_SHARE_READ, nullptr, OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, nullptr);
         check(handle != INVALID_HANDLE_VALUE, "Lock test preference against replacement");
+#elif JUCE_MAC
+        const auto config = sandbox.getChildFile("not-a-config-directory");
+        check(config.replaceWithText("fixture"), "Use a read-only preference path inside the sandbox");
 #else
         // Procfs refuses arbitrary file creation even in a root-owned test container.
         const juce::File config("/proc");
